@@ -1,0 +1,1001 @@
+Id,First_Name_x,Gender_x,Salary_x,Bonus_Percent_x,Senior_Management_x,Team_x,First_Name_y,Gender_y,Salary_y,Bonus_Percent_y,Senior_Management_y,Team_y,_merge
+1,Douglas,Male,97308,6.945,True,Marketing,Douglas,Male,97308,6.945,True,Marketing,both
+2,Thomas,Male,61933,4.17,True,,Thomas,Male,61933,4.17,True,,both
+3,Maria,Female,130590,11.858,False,Finance,Maria,Female,130590,11.858,False,Finance,both
+4,Jerry,Male,138705,9.34,True,Finance,Jerry,Male,138705,9.34,True,Finance,both
+5,Larry,Male,101004,1.389,True,Client Services,Larry,Male,101004,1.389,True,Client Services,both
+6,Dennis,Male,115163,10.125,False,Legal,Dennis,Male,115163,10.125,False,Legal,both
+7,Ruby,Female,65476,10.012,True,Product,Ruby,Female,65476,10.012,True,Product,both
+8,,Female,45906,11.598,,Finance,,Female,45906,11.598,,Finance,both
+9,Angela,Female,95570,18.523,True,Engineering,Angela,Female,95570,18.523,True,Engineering,both
+10,Frances,Female,139852,7.524,True,Business Development,Frances,Female,139852,7.524,True,Business Development,both
+11,Louise,Female,63241,15.132,True,,Louise,Female,63241,15.132,True,,both
+12,Julie,Female,102508,12.637,True,Legal,Julie,Female,102508,12.637,True,Legal,both
+13,Brandon,Male,112807,17.492,True,Human Resources,Brandon,Male,112807,17.492,True,Human Resources,both
+14,Gary,Male,109831,5.831,False,Sales,Gary,Male,109831,5.831,False,Sales,both
+15,Kimberly,Female,41426,14.543,True,Finance,Kimberly,Female,41426,14.543,True,Finance,both
+16,Lillian,Female,59414,1.256,False,Product,Lillian,Female,59414,1.256,False,Product,both
+17,Jeremy,Male,90370,7.369,False,Human Resources,Jeremy,Male,90370,7.369,False,Human Resources,both
+18,Shawn,Male,111737,6.414,False,Product,Shawn,Male,111737,6.414,False,Product,both
+19,Diana,Female,132940,19.082,False,Client Services,Diana,Female,132940,19.082,False,Client Services,both
+20,Donna,Female,81014,1.894,False,Product,Donna,Female,81014,1.894,False,Product,both
+21,Lois,,64714,4.934,True,Legal,Lois,,64714,4.934,True,Legal,both
+22,Matthew,Male,100612,13.645,False,Marketing,Matthew,Male,100612,13.645,False,Marketing,both
+23,Joshua,,90816,18.816,True,Client Services,Joshua,,90816,18.816,True,Client Services,both
+24,,Male,125792,5.042,,,,Male,125792,5.042,,,both
+25,John,Male,97950,13.873,False,Client Services,John,Male,97950,13.873,False,Client Services,both
+26,,Male,37076,18.576,,Client Services,,Male,37076,18.576,,Client Services,both
+27,Craig,Male,37598,7.757,True,Marketing,Craig,Male,37598,7.757,True,Marketing,both
+28,Scott,,122367,5.218,False,Legal,Scott,,122367,5.218,False,Legal,both
+29,Terry,Male,124008,13.464,True,Client Services,Terry,Male,124008,13.464,True,Client Services,both
+30,Benjamin,Male,79529,7.008,True,Legal,Benjamin,Male,79529,7.008,True,Legal,both
+31,Christina,Female,118780,9.096,True,Engineering,Christina,Female,118780,9.096,True,Engineering,both
+32,Joyce,,88657,12.752,False,Product,Joyce,,88657,12.752,False,Product,both
+33,,Male,122340,6.417,,,,Male,122340,6.417,,,both
+34,Jean,Female,119082,16.18,False,Business Development,Jean,Female,119082,16.18,False,Business Development,both
+35,Jerry,Male,95734,19.096,False,Client Services,Jerry,Male,95734,19.096,False,Client Services,both
+36,Theresa,Female,85182,16.675,False,Sales,Theresa,Female,85182,16.675,False,Sales,both
+37,Rachel,Female,142032,12.599,False,Business Development,Rachel,Female,142032,12.599,False,Business Development,both
+38,Linda,Female,57427,9.557,True,Client Services,Linda,Female,57427,9.557,True,Client Services,both
+39,Stephanie,Female,36844,5.574,True,Business Development,Stephanie,Female,36844,5.574,True,Business Development,both
+40,,Male,122173,7.797,,Client Services,,Male,122173,7.797,,Client Services,both
+41,Michael,Male,99283,2.665,True,Distribution,Michael,Male,99283,2.665,True,Distribution,both
+42,Christine,,66582,11.308,True,Business Development,Christine,,66582,11.308,True,Business Development,both
+43,Beverly,Female,121918,15.835,False,Legal,Beverly,Female,121918,15.835,False,Legal,both
+44,Marilyn,Female,73524,5.207,True,Marketing,Marilyn,Female,73524,5.207,True,Marketing,both
+45,Cynthia,Female,145146,7.482,True,Product,Cynthia,Female,145146,7.482,True,Product,both
+46,Roger,Male,88010,13.886,True,Sales,Roger,Male,88010,13.886,True,Sales,both
+47,Bruce,Male,114796,6.796,False,Finance,Bruce,Male,114796,6.796,False,Finance,both
+48,Kathy,Female,66820,9.0,True,Client Services,Kathy,Female,66820,9.0,True,Client Services,both
+49,Clarence,Male,93581,6.083,True,Business Development,Clarence,Male,93581,6.083,True,Business Development,both
+50,Chris,,113590,3.055,False,Sales,Chris,,113590,3.055,False,Sales,both
+51,Nancy,Female,94976,13.83,True,Engineering,Nancy,Female,94976,13.83,True,Engineering,both
+52,,,41126,14.009,,Sales,,,41126,14.009,,Sales,both
+53,Todd,Male,49339,1.695,True,Human Resources,Todd,Male,49339,1.695,True,Human Resources,both
+54,Alan,,40341,17.578,True,Finance,Alan,,40341,17.578,True,Finance,both
+55,Sara,Female,83677,8.999,False,Engineering,Sara,Female,83677,8.999,False,Engineering,both
+56,Karen,Female,102488,17.653,True,Product,Karen,Female,102488,17.653,True,Product,both
+57,Carl,Male,130276,16.084,True,Finance,Carl,Male,130276,16.084,True,Finance,both
+58,Henry,Male,64715,15.107,True,Human Resources,Henry,Male,64715,15.107,True,Human Resources,both
+59,Theresa,Female,72670,1.481,True,Engineering,Theresa,Female,72670,1.481,True,Engineering,both
+60,Irene,Female,66851,11.279,False,Engineering,Irene,Female,66851,11.279,False,Engineering,both
+61,Paula,,48866,4.271,False,Distribution,Paula,,48866,4.271,False,Distribution,both
+62,Denise,Female,106862,3.699,False,Business Development,Denise,Female,106862,3.699,False,Business Development,both
+63,,Female,58112,19.414,,Marketing,,Female,58112,19.414,,Marketing,both
+64,Matthew,Male,35203,18.04,False,Human Resources,Matthew,Male,35203,18.04,False,Human Resources,both
+65,Kathleen,,77834,18.771,False,Business Development,Kathleen,,77834,18.771,False,Business Development,both
+66,Steve,Male,61310,12.428,True,Distribution,Steve,Male,61310,12.428,True,Distribution,both
+67,Nancy,Female,125250,2.672,True,Business Development,Nancy,Female,125250,2.672,True,Business Development,both
+68,Rachel,Female,51178,9.735,True,Finance,Rachel,Female,51178,9.735,True,Finance,both
+69,Jose,Male,84834,14.33,True,Finance,Jose,Male,84834,14.33,True,Finance,both
+70,Irene,,100863,4.382,True,Finance,Irene,,100863,4.382,True,Finance,both
+71,Todd,,84692,6.617,False,Client Services,Todd,,84692,6.617,False,Client Services,both
+72,Johnny,Male,118172,16.194,True,Sales,Johnny,Male,118172,16.194,True,Sales,both
+73,Bobby,Male,54043,3.833,False,Product,Bobby,Male,54043,3.833,False,Product,both
+74,Frances,Female,90582,4.709,True,Sales,Frances,Female,90582,4.709,True,Sales,both
+75,Thomas,Male,62096,17.029,False,Marketing,Thomas,Male,62096,17.029,False,Marketing,both
+76,Bonnie,Female,104897,5.118,True,Human Resources,Bonnie,Female,104897,5.118,True,Human Resources,both
+77,Margaret,Female,131604,7.353,True,Distribution,Margaret,Female,131604,7.353,True,Distribution,both
+78,Charles,Male,107391,1.26,True,Marketing,Charles,Male,107391,1.26,True,Marketing,both
+79,Robin,Female,114797,5.965,True,Sales,Robin,Female,114797,5.965,True,Sales,both
+80,Bonnie,Female,115814,4.99,False,Product,Bonnie,Female,115814,4.99,False,Product,both
+81,Gerald,,137126,15.602,True,Sales,Gerald,,137126,15.602,True,Sales,both
+82,Christopher,Male,47369,14.822,False,Legal,Christopher,Male,47369,14.822,False,Legal,both
+83,Steven,Male,35095,8.379,True,Client Services,Steven,Male,35095,8.379,True,Client Services,both
+84,Shawn,Male,148115,6.539,True,Finance,Shawn,Male,148115,6.539,True,Finance,both
+85,Doris,Female,83072,7.511,False,Finance,Doris,Female,83072,7.511,False,Finance,both
+86,Jeremy,Male,100238,3.887,True,Client Services,Jeremy,Male,100238,3.887,True,Client Services,both
+87,Annie,,103495,17.29,True,Business Development,Annie,,103495,17.29,True,Business Development,both
+88,Annie,Female,144887,8.276,True,Sales,Annie,Female,144887,8.276,True,Sales,both
+89,Donna,Female,64088,6.155,True,Legal,Donna,Female,64088,6.155,True,Legal,both
+90,Janice,Female,51082,11.955,False,Legal,Janice,Female,51082,11.955,False,Legal,both
+91,Janice,,91719,11.583,True,Legal,Janice,,91719,11.583,True,Legal,both
+92,James,,128771,8.309,False,,James,,128771,8.309,False,,both
+93,Linda,Female,119009,12.506,True,Business Development,Linda,Female,119009,12.506,True,Business Development,both
+94,Virginia,,111858,1.601,True,Legal,Virginia,,111858,1.601,True,Legal,both
+95,Harry,Male,130620,7.03,False,Legal,Harry,Male,130620,7.03,False,Legal,both
+96,Heather,Female,43026,14.166,False,Client Services,Heather,Female,43026,14.166,False,Client Services,both
+97,Cynthia,Female,142321,1.737,False,Finance,Cynthia,Female,142321,1.737,False,Finance,both
+98,Laura,,140371,10.62,True,Marketing,Laura,,140371,10.62,True,Marketing,both
+99,Tina,Female,100705,16.961,True,Marketing,Tina,Female,100705,16.961,True,Marketing,both
+100,Harold,Male,77544,12.447,False,Business Development,Harold,Male,77544,12.447,False,Business Development,both
+101,Melissa,Female,48109,14.995,False,Finance,Melissa,Female,48109,14.995,False,Finance,both
+102,Aaron,Male,61602,11.849,True,Marketing,Aaron,Male,61602,11.849,True,Marketing,both
+103,Jack,Male,103902,12.159,False,Client Services,Jack,Male,103902,12.159,False,Client Services,both
+104,Phyllis,Female,136984,8.932,True,Finance,Phyllis,Female,136984,8.932,True,Finance,both
+105,John,Male,80740,19.305,False,Marketing,John,Male,80740,19.305,False,Marketing,both
+106,Kathy,Female,91712,8.567,False,Finance,Kathy,Female,91712,8.567,False,Finance,both
+107,Paul,Male,42146,3.046,False,Legal,Paul,Male,42146,3.046,False,Legal,both
+108,Steven,Male,68680,16.565,False,Legal,Steven,Male,68680,16.565,False,Legal,both
+109,Russell,,133980,12.396,True,Legal,Russell,,133980,12.396,True,Legal,both
+110,Christopher,Male,37919,11.449,False,,Christopher,Male,37919,11.449,False,,both
+111,Shirley,Female,147113,16.135,False,Legal,Shirley,Female,147113,16.135,False,Legal,both
+112,Bonnie,Female,42153,8.454,True,Business Development,Bonnie,Female,42153,8.454,True,Business Development,both
+113,Willie,Male,64363,4.023,False,Marketing,Willie,Male,64363,4.023,False,Marketing,both
+114,Tina,Female,114767,3.711,True,Engineering,Tina,Female,114767,3.711,True,Engineering,both
+115,Ashley,Female,58698,6.811,True,Business Development,Ashley,Female,58698,6.811,True,Business Development,both
+116,Pamela,Female,54585,4.166,False,Product,Pamela,Female,54585,4.166,False,Product,both
+117,,Male,76189,18.988,,Legal,,Male,76189,18.988,,Legal,both
+118,Steven,Male,109095,9.494,False,Finance,Steven,Male,109095,9.494,False,Finance,both
+119,Andrea,Female,120204,9.557,False,Business Development,Andrea,Female,120204,9.557,False,Business Development,both
+120,Paul,Male,41054,12.299,False,Marketing,Paul,Male,41054,12.299,False,Marketing,both
+121,Peter,Male,84885,15.402,False,Business Development,Peter,Male,84885,15.402,False,Business Development,both
+122,Kathleen,,119735,18.74,False,Product,Kathleen,,119735,18.74,False,Product,both
+123,Christina,Female,110169,13.892,True,Engineering,Christina,Female,110169,13.892,True,Engineering,both
+124,Helen,Female,73789,14.841,True,Product,Helen,Female,73789,14.841,True,Product,both
+125,Marilyn,Female,76078,2.401,True,Product,Marilyn,Female,76078,2.401,True,Product,both
+126,Patricia,Female,49368,14.226,False,Human Resources,Patricia,Female,49368,14.226,False,Human Resources,both
+127,Michelle,Female,57325,17.179,True,Human Resources,Michelle,Female,57325,17.179,True,Human Resources,both
+128,William,Male,66521,5.83,False,Human Resources,William,Male,66521,5.83,False,Human Resources,both
+129,Kenneth,Male,127654,16.439,True,Client Services,Kenneth,Male,127654,16.439,True,Client Services,both
+130,Antonio,Male,60866,13.101,True,Business Development,Antonio,Male,60866,13.101,True,Business Development,both
+131,Shirley,Female,41334,6.219,True,Human Resources,Shirley,Female,41334,6.219,True,Human Resources,both
+132,Rebecca,Female,94231,17.517,False,Product,Rebecca,Female,94231,17.517,False,Product,both
+133,Carlos,Male,146670,10.763,False,Human Resources,Carlos,Male,146670,10.763,False,Human Resources,both
+134,Lois,Female,106317,2.235,True,Client Services,Lois,Female,106317,2.235,True,Client Services,both
+135,Carolyn,Female,109260,2.65,True,Business Development,Carolyn,Female,109260,2.65,True,Business Development,both
+136,Gloria,Female,134148,8.833,True,Legal,Gloria,Female,134148,8.833,True,Legal,both
+137,Henry,Male,43542,19.687,False,Legal,Henry,Male,43542,19.687,False,Legal,both
+138,Adam,Male,95327,15.12,False,Distribution,Adam,Male,95327,15.12,False,Distribution,both
+139,Ashley,Female,112238,6.03,True,Engineering,Ashley,Female,112238,6.03,True,Engineering,both
+140,,Female,132373,10.527,,,,Female,132373,10.527,,,both
+141,Shirley,Female,113850,1.854,False,Marketing,Shirley,Female,113850,1.854,False,Marketing,both
+142,Adam,Male,110194,14.727,True,Product,Adam,Male,110194,14.727,True,Product,both
+143,Elizabeth,Female,146129,5.687,False,Finance,Elizabeth,Female,146129,5.687,False,Finance,both
+144,Teresa,,140013,8.689,True,Engineering,Teresa,,140013,8.689,True,Engineering,both
+145,Nicole,,122717,12.452,False,Sales,Nicole,,122717,12.452,False,Sales,both
+146,Jennifer,Female,71715,13.079,True,Client Services,Jennifer,Female,71715,13.079,True,Client Services,both
+147,Patricia,Female,95322,4.15,False,Product,Patricia,Female,95322,4.15,False,Product,both
+148,Philip,Male,89227,3.996,False,Legal,Philip,Male,89227,3.996,False,Legal,both
+149,Patrick,,124488,14.837,True,Sales,Patrick,,124488,14.837,True,Sales,both
+150,,Female,86230,8.578,,Distribution,,Female,86230,8.578,,Distribution,both
+151,Sean,Male,135490,19.934,False,Marketing,Sean,Male,135490,19.934,False,Marketing,both
+152,Brandon,,121333,15.295,False,Business Development,Brandon,,121333,15.295,False,Business Development,both
+153,Ruth,Female,129297,8.067,True,Client Services,Ruth,Female,129297,8.067,True,Client Services,both
+154,Victor,,84546,10.489,True,Finance,Victor,,84546,10.489,True,Finance,both
+155,Rebecca,Female,85730,5.359,True,Product,Rebecca,Female,85730,5.359,True,Product,both
+156,Marie,Female,104058,17.695,True,Business Development,Marie,Female,104058,17.695,True,Business Development,both
+157,Howard,Male,105062,1.563,False,Human Resources,Howard,Male,105062,1.563,False,Human Resources,both
+158,,Female,79536,14.443,,Product,,Female,79536,14.443,,Product,both
+159,Norma,Female,114412,8.756,True,Marketing,Norma,Female,114412,8.756,True,Marketing,both
+160,James,,68501,14.316,False,Marketing,James,,68501,14.316,False,Marketing,both
+161,Kathy,Female,149563,16.991,True,Finance,Kathy,Female,149563,16.991,True,Finance,both
+162,Marilyn,,103386,11.451,False,Distribution,Marilyn,,103386,11.451,False,Distribution,both
+163,Arthur,Male,89786,14.422,True,Legal,Arthur,Male,89786,14.422,True,Legal,both
+164,Terry,Male,52226,19.135,False,Client Services,Terry,Male,52226,19.135,False,Client Services,both
+165,Mary,Female,134645,18.197,False,Business Development,Mary,Female,134645,18.197,False,Business Development,both
+166,,Female,59148,9.061,,Legal,,Female,59148,9.061,,Legal,both
+167,,Female,42341,7.014,,Sales,,Female,42341,7.014,,Sales,both
+168,Christopher,Male,142178,17.984,True,Sales,Christopher,Male,142178,17.984,True,Sales,both
+169,Peter,,38989,7.017,True,Marketing,Peter,,38989,7.017,True,Marketing,both
+170,Michelle,Female,53754,5.455,True,Product,Michelle,Female,53754,5.455,True,Product,both
+171,Irene,Female,133772,19.02,True,Sales,Irene,Female,133772,19.02,True,Sales,both
+172,Patrick,Male,143499,17.495,True,Engineering,Patrick,Male,143499,17.495,True,Engineering,both
+173,Sara,Female,97058,9.402,False,Finance,Sara,Female,97058,9.402,False,Finance,both
+174,Lillian,Female,85446,3.959,True,Engineering,Lillian,Female,85446,3.959,True,Engineering,both
+175,,,40297,6.185,,Client Services,,,40297,6.185,,Client Services,both
+176,Willie,Male,146651,1.451,True,Engineering,Willie,Male,146651,1.451,True,Engineering,both
+177,Victor,Male,124486,10.166,False,Product,Victor,Male,124486,10.166,False,Product,both
+178,Wayne,Male,102652,14.085,True,Distribution,Wayne,Male,102652,14.085,True,Distribution,both
+179,Jane,Female,144474,17.648,False,Product,Jane,Female,144474,17.648,False,Product,both
+180,Jessica,Female,68759,19.343,True,Finance,Jessica,Female,68759,19.343,True,Finance,both
+181,Mark,Male,57286,5.025,True,Business Development,Mark,Male,57286,5.025,True,Business Development,both
+182,Randy,Male,58129,1.952,True,Distribution,Randy,Male,58129,1.952,True,Distribution,both
+183,Lillian,Female,123940,12.184,True,Business Development,Lillian,Female,123940,12.184,True,Business Development,both
+184,Ruth,,98233,2.518,True,Distribution,Ruth,,98233,2.518,True,Distribution,both
+185,Jerry,Male,140810,9.177,True,Client Services,Jerry,Male,140810,9.177,True,Client Services,both
+186,Sandra,Female,42090,8.842,True,Legal,Sandra,Female,42090,8.842,True,Legal,both
+187,,Female,149654,1.825,,Sales,,Female,149654,1.825,,Sales,both
+188,Roger,Male,51430,6.46,False,Marketing,Roger,Male,51430,6.46,False,Marketing,both
+189,Charles,Male,71749,15.931,False,Legal,Charles,Male,71749,15.931,False,Legal,both
+190,Clarence,Male,85700,1.215,False,Sales,Clarence,Male,85700,1.215,False,Sales,both
+191,Carol,Female,57783,9.129,False,Finance,Carol,Female,57783,9.129,False,Finance,both
+192,Lois,Female,36946,6.652,False,Engineering,Lois,Female,36946,6.652,False,Engineering,both
+193,Barbara,,99326,16.475,True,Legal,Barbara,,99326,16.475,True,Legal,both
+194,Rebecca,Female,109259,4.443,True,Legal,Rebecca,Female,109259,4.443,True,Legal,both
+195,Irene,Female,131038,8.996,False,Distribution,Irene,Female,131038,8.996,False,Distribution,both
+196,Ronald,Male,121068,12.757,True,Product,Ronald,Male,121068,12.757,True,Product,both
+197,Steven,Male,62719,19.127,False,Client Services,Steven,Male,62719,19.127,False,Client Services,both
+198,Carolyn,Female,69268,3.031,False,Client Services,Carolyn,Female,69268,3.031,False,Client Services,both
+199,Maria,Female,36067,9.64,True,Product,Maria,Female,36067,9.64,True,Product,both
+200,Jonathan,Male,130581,16.736,True,,Jonathan,Male,130581,16.736,True,,both
+201,Gary,Male,89661,8.525,False,Finance,Gary,Male,89661,8.525,False,Finance,both
+202,Kimberly,Female,36643,7.953,False,Marketing,Kimberly,Female,36643,7.953,False,Marketing,both
+203,Roger,Male,140558,5.084,True,Sales,Roger,Male,140558,5.084,True,Sales,both
+204,Diana,Female,103521,2.784,True,Business Development,Diana,Female,103521,2.784,True,Business Development,both
+205,Willie,Male,55281,4.935,True,Marketing,Willie,Male,55281,4.935,True,Marketing,both
+206,Brandon,Male,115711,8.012,True,Finance,Brandon,Male,115711,8.012,True,Finance,both
+207,Patricia,Female,114079,8.399,True,Client Services,Patricia,Female,114079,8.399,True,Client Services,both
+208,Katherine,Female,57531,1.767,False,Client Services,Katherine,Female,57531,1.767,False,Client Services,both
+209,Jonathan,Male,141069,4.903,False,Human Resources,Jonathan,Male,141069,4.903,False,Human Resources,both
+210,Emily,Female,89434,11.295,False,Engineering,Emily,Female,89434,11.295,False,Engineering,both
+211,Ruth,Female,44639,9.148,True,Legal,Ruth,Female,44639,9.148,True,Legal,both
+212,Linda,Female,110967,19.612,True,Human Resources,Linda,Female,110967,19.612,True,Human Resources,both
+213,Lisa,Female,115387,1.821,False,Client Services,Lisa,Female,115387,1.821,False,Client Services,both
+214,Evelyn,Female,81673,15.364,True,Engineering,Evelyn,Female,81673,15.364,True,Engineering,both
+215,Julie,Female,109588,3.55,False,Engineering,Julie,Female,109588,3.55,False,Engineering,both
+216,Mary,Female,92544,3.8,False,Client Services,Mary,Female,92544,3.8,False,Client Services,both
+217,Matthew,Male,142373,2.462,False,Marketing,Matthew,Male,142373,2.462,False,Marketing,both
+218,Douglas,Male,83341,1.015,True,Client Services,Douglas,Male,83341,1.015,True,Client Services,both
+219,Gregory,,98865,10.628,True,Finance,Gregory,,98865,10.628,True,Finance,both
+220,Billy,Male,120444,7.768,True,Finance,Billy,Male,120444,7.768,True,Finance,both
+221,,Female,71945,5.56,,Marketing,,Female,71945,5.56,,Marketing,both
+222,Gregory,Male,109564,3.845,False,Legal,Gregory,Male,109564,3.845,False,Legal,both
+223,Jason,Male,78417,3.067,False,Finance,Jason,Male,78417,3.067,False,Finance,both
+224,Daniel,Male,106947,15.866,True,Legal,Daniel,Male,106947,15.866,True,Legal,both
+225,Sarah,Female,87298,2.311,False,Distribution,Sarah,Female,87298,2.311,False,Distribution,both
+226,Harry,Male,64579,15.266,True,Sales,Harry,Male,64579,15.266,True,Sales,both
+227,Kathy,Female,50905,9.404,True,Finance,Kathy,Female,50905,9.404,True,Finance,both
+228,Todd,Male,59728,11.226,True,Client Services,Todd,Male,59728,11.226,True,Client Services,both
+229,Bobby,Male,51685,17.445,True,Engineering,Bobby,Male,51685,17.445,True,Engineering,both
+230,Jeremy,Male,49542,1.679,True,Distribution,Jeremy,Male,49542,1.679,True,Distribution,both
+231,George,,38375,8.999,False,Legal,George,,38375,8.999,False,Legal,both
+232,Diane,Female,64084,17.018,False,Product,Diane,Female,64084,17.018,False,Product,both
+233,Marilyn,Female,147663,10.263,False,Human Resources,Marilyn,Female,147663,10.263,False,Human Resources,both
+234,Kathryn,Female,73935,14.752,False,Sales,Kathryn,Female,73935,14.752,False,Sales,both
+235,Irene,Female,40837,12.182,True,Client Services,Irene,Female,40837,12.182,True,Client Services,both
+236,Norma,Female,94393,3.643,True,Engineering,Norma,Female,94393,3.643,True,Engineering,both
+237,Laura,Female,42087,2.624,False,Product,Laura,Female,42087,2.624,False,Product,both
+238,Cheryl,Female,52080,9.375,False,Legal,Cheryl,Female,52080,9.375,False,Legal,both
+239,Kevin,Male,35061,5.128,False,Legal,Kevin,Male,35061,5.128,False,Legal,both
+240,Lillian,,64164,17.612,False,Human Resources,Lillian,,64164,17.612,False,Human Resources,both
+241,Phyllis,,94088,19.107,False,Distribution,Phyllis,,94088,19.107,False,Distribution,both
+242,Walter,Male,127813,5.961,False,Finance,Walter,Male,127813,5.961,False,Finance,both
+243,Robert,Male,38041,18.428,True,Engineering,Robert,Male,38041,18.428,True,Engineering,both
+244,Jimmy,Male,126310,5.413,True,Product,Jimmy,Male,126310,5.413,True,Product,both
+245,Clarence,Male,142561,8.866,False,Client Services,Clarence,Male,142561,8.866,False,Client Services,both
+246,Victor,Male,70817,17.138,False,Engineering,Victor,Male,70817,17.138,False,Engineering,both
+247,Fred,,59937,12.045,True,Human Resources,Fred,,59937,12.045,True,Human Resources,both
+248,Brenda,,106115,3.742,True,Product,Brenda,,106115,3.742,True,Product,both
+249,Justin,Male,82782,4.366,True,Distribution,Justin,Male,82782,4.366,True,Distribution,both
+250,Betty,Female,104896,19.55,True,Business Development,Betty,Female,104896,19.55,True,Business Development,both
+251,Randy,,133943,8.94,True,Sales,Randy,,133943,8.94,True,Sales,both
+252,Sharon,,83658,6.513,False,Business Development,Sharon,,83658,6.513,False,Business Development,both
+253,Ralph,Male,71896,4.232,True,Marketing,Ralph,Male,71896,4.232,True,Marketing,both
+254,,,113732,10.391,,Sales,,,113732,10.391,,Sales,both
+255,Edward,Male,110485,7.995,False,Client Services,Edward,Male,110485,7.995,False,Client Services,both
+256,Denise,Female,115118,5.108,False,Human Resources,Denise,Female,115118,5.108,False,Human Resources,both
+257,Debra,Female,48696,4.75,False,Legal,Debra,Female,48696,4.75,False,Legal,both
+258,,Male,42676,15.517,,Sales,,Male,42676,15.517,,Sales,both
+259,Michael,Male,43586,12.659,False,,Michael,Male,43586,12.659,False,,both
+260,Henry,Male,89258,15.585,True,Human Resources,Henry,Male,89258,15.585,True,Human Resources,both
+261,Gloria,Female,90730,2.491,False,Distribution,Gloria,Female,90730,2.491,False,Distribution,both
+262,Marie,Female,100308,13.677,False,Product,Marie,Female,100308,13.677,False,Product,both
+263,Anne,Female,69134,3.723,True,Engineering,Anne,Female,69134,3.723,True,Engineering,both
+264,Sarah,,58295,14.603,True,Engineering,Sarah,,58295,14.603,True,Engineering,both
+265,Stephanie,Female,50141,13.218,True,Human Resources,Stephanie,Female,50141,13.218,True,Human Resources,both
+266,Roy,Male,101941,3.45,False,Client Services,Roy,Male,101941,3.45,False,Client Services,both
+267,,Female,115145,14.063,,Distribution,,Female,115145,14.063,,Distribution,both
+268,,Male,40451,16.044,,Distribution,,Male,40451,16.044,,Distribution,both
+269,Irene,Female,56526,5.81,True,Finance,Irene,Female,56526,5.81,True,Finance,both
+270,,Female,145316,18.517,,Human Resources,,Female,145316,18.517,,Human Resources,both
+271,Thomas,Male,103235,9.554,True,Human Resources,Thomas,Male,103235,9.554,True,Human Resources,both
+272,Frank,,58563,12.062,True,Marketing,Frank,,58563,12.062,True,Marketing,both
+273,Fred,Male,74129,18.225,False,Product,Fred,Male,74129,18.225,False,Product,both
+274,Nicholas,Male,74669,1.113,True,Product,Nicholas,Male,74669,1.113,True,Product,both
+275,Howard,Male,97490,5.46,True,Marketing,Howard,Male,97490,5.46,True,Marketing,both
+276,Debra,Female,104250,18.456,True,Business Development,Debra,Female,104250,18.456,True,Business Development,both
+277,Christine,Female,94345,11.996,False,Finance,Christine,Female,94345,11.996,False,Finance,both
+278,Brenda,,82439,19.062,False,Sales,Brenda,,82439,19.062,False,Sales,both
+279,Betty,Female,51613,12.984,False,Distribution,Betty,Female,51613,12.984,False,Distribution,both
+280,Ruby,Female,105946,1.139,False,Business Development,Ruby,Female,105946,1.139,False,Business Development,both
+281,Kevin,Male,46080,9.635,False,Business Development,Kevin,Male,46080,9.635,False,Business Development,both
+282,Arthur,Male,134610,6.147,True,Human Resources,Arthur,Male,134610,6.147,True,Human Resources,both
+283,Carl,,125104,12.345,False,Client Services,Carl,,125104,12.345,False,Client Services,both
+284,Todd,Male,107281,1.612,True,Engineering,Todd,Male,107281,1.612,True,Engineering,both
+285,Brenda,Female,141521,4.337,False,Client Services,Brenda,Female,141521,4.337,False,Client Services,both
+286,Judy,Female,65931,2.304,False,Human Resources,Judy,Female,65931,2.304,False,Human Resources,both
+287,Todd,Male,69989,10.985,True,Finance,Todd,Male,69989,10.985,True,Finance,both
+288,Lois,Female,147183,9.999,True,Client Services,Lois,Female,147183,9.999,True,Client Services,both
+289,Walter,,66757,18.099,False,Distribution,Walter,,66757,18.099,False,Distribution,both
+290,Jessica,Female,75145,6.388,True,Legal,Jessica,Female,75145,6.388,True,Legal,both
+291,Jeremy,Male,129460,13.657,True,,Jeremy,Male,129460,13.657,True,,both
+292,Tammy,Female,132839,17.463,True,Client Services,Tammy,Female,132839,17.463,True,Client Services,both
+293,Anne,Female,44537,18.284,True,Client Services,Anne,Female,44537,18.284,True,Client Services,both
+294,Jesse,Male,118733,9.653,False,Marketing,Jesse,Male,118733,9.653,False,Marketing,both
+295,Virginia,Female,46905,19.154,False,Distribution,Virginia,Female,46905,19.154,False,Distribution,both
+296,Jesse,Male,79582,3.873,False,Legal,Jesse,Male,79582,3.873,False,Legal,both
+297,Jeremy,,55394,3.18,True,Sales,Jeremy,,55394,3.18,True,Sales,both
+298,Daniel,Male,123811,7.664,True,Human Resources,Daniel,Male,123811,7.664,True,Human Resources,both
+299,Patrick,,137314,4.542,True,Marketing,Patrick,,137314,4.542,True,Marketing,both
+300,Emily,Female,36711,19.028,True,Human Resources,Emily,Female,36711,19.028,True,Human Resources,both
+301,Alan,Male,111786,3.592,True,Engineering,Alan,Male,111786,3.592,True,Engineering,both
+302,James,Male,72257,13.023,False,Engineering,James,Male,72257,13.023,False,Engineering,both
+303,Adam,Male,71276,5.027,True,Human Resources,Adam,Male,71276,5.027,True,Human Resources,both
+304,Joan,,38712,3.657,False,Client Services,Joan,,38712,3.657,False,Client Services,both
+305,Jeremy,Male,46930,18.702,True,Finance,Jeremy,Male,46930,18.702,True,Finance,both
+306,Margaret,Female,125220,3.733,False,Marketing,Margaret,Female,125220,3.733,False,Marketing,both
+307,Mark,Male,121477,17.44,True,Business Development,Mark,Male,121477,17.44,True,Business Development,both
+308,Marilyn,Female,86386,2.937,False,Distribution,Marilyn,Female,86386,2.937,False,Distribution,both
+309,Cheryl,Female,81308,2.196,True,Legal,Cheryl,Female,81308,2.196,True,Legal,both
+310,Benjamin,Male,84810,15.794,False,Marketing,Benjamin,Male,84810,15.794,False,Marketing,both
+311,Harold,Male,66775,2.158,True,Legal,Harold,Male,66775,2.158,True,Legal,both
+312,Ernest,,72145,13.448,True,Finance,Ernest,,72145,13.448,True,Finance,both
+313,Gerald,Male,121604,1.923,True,Sales,Gerald,Male,121604,1.923,True,Sales,both
+314,Judy,Female,109510,13.457,True,Legal,Judy,Female,109510,13.457,True,Legal,both
+315,Bobby,Male,112117,6.338,False,,Bobby,Male,112117,6.338,False,,both
+316,Bobby,,108127,15.858,False,Client Services,Bobby,,108127,15.858,False,Client Services,both
+317,Marie,Female,123711,10.966,False,Product,Marie,Female,123711,10.966,False,Product,both
+318,Kathy,Female,132381,8.34,False,Business Development,Kathy,Female,132381,8.34,False,Business Development,both
+319,Roy,Male,148225,1.841,False,Finance,Roy,Male,148225,1.841,False,Finance,both
+320,Jacqueline,Female,145988,18.243,False,Marketing,Jacqueline,Female,145988,18.243,False,Marketing,both
+321,,Female,62960,14.356,,Sales,,Female,62960,14.356,,Sales,both
+322,Julie,Female,56926,7.507,False,Sales,Julie,Female,56926,7.507,False,Sales,both
+323,Douglas,Male,41428,14.372,False,Product,Douglas,Male,41428,14.372,False,Product,both
+324,Linda,Female,115658,3.041,True,Sales,Linda,Female,115658,3.041,True,Sales,both
+325,Ruby,Female,76707,6.031,False,Business Development,Ruby,Female,76707,6.031,False,Business Development,both
+326,Russell,Male,60388,17.885,False,Client Services,Russell,Male,60388,17.885,False,Client Services,both
+327,Jeffrey,Male,45150,12.075,True,Product,Jeffrey,Male,45150,12.075,True,Product,both
+328,Aaron,Male,58755,5.097,True,Marketing,Aaron,Male,58755,5.097,True,Marketing,both
+329,Samuel,Male,76076,5.319,True,Finance,Samuel,Male,76076,5.319,True,Finance,both
+330,,Male,87760,14.987,,Engineering,,Male,87760,14.987,,Engineering,both
+331,Randy,Male,135119,7.887,False,Client Services,Randy,Male,135119,7.887,False,Client Services,both
+332,Evelyn,Female,36759,17.269,True,Marketing,Evelyn,Female,36759,17.269,True,Marketing,both
+333,Fred,Male,121723,18.645,True,Product,Fred,Male,121723,18.645,True,Product,both
+334,Shirley,Female,110061,7.494,False,Client Services,Shirley,Female,110061,7.494,False,Client Services,both
+335,Todd,Male,85074,1.844,False,Client Services,Todd,Male,85074,1.844,False,Client Services,both
+336,Robert,Male,85799,19.93,False,Finance,Robert,Male,85799,19.93,False,Finance,both
+337,Mark,Male,75150,12.182,True,Legal,Mark,Male,75150,12.182,True,Legal,both
+338,Earl,Male,91344,4.035,True,Sales,Earl,Male,91344,4.035,True,Sales,both
+339,Richard,Male,86326,10.717,False,Product,Richard,Male,86326,10.717,False,Product,both
+340,Michael,Male,98753,16.443,True,Human Resources,Michael,Male,98753,16.443,True,Human Resources,both
+341,Steven,Male,113060,2.846,True,Sales,Steven,Male,113060,2.846,True,Sales,both
+342,Carlos,Male,77327,11.58,True,Finance,Carlos,Male,77327,11.58,True,Finance,both
+343,Marie,Female,62666,10.247,False,Product,Marie,Female,62666,10.247,False,Product,both
+344,Ronald,Male,96633,4.99,True,Engineering,Ronald,Male,96633,4.99,True,Engineering,both
+345,Scott,Male,58248,3.914,False,Business Development,Scott,Male,58248,3.914,False,Business Development,both
+346,Steven,Male,83706,6.96,True,Human Resources,Steven,Male,83706,6.96,True,Human Resources,both
+347,James,Male,74086,5.778,True,Human Resources,James,Male,74086,5.778,True,Human Resources,both
+348,Lori,Female,95389,14.223,False,Sales,Lori,Female,95389,14.223,False,Sales,both
+349,Philip,Male,129968,19.897,False,Finance,Philip,Male,129968,19.897,False,Finance,both
+350,Phyllis,Female,140347,8.723,False,Sales,Phyllis,Female,140347,8.723,False,Sales,both
+351,Thomas,,41549,3.95,False,Sales,Thomas,,41549,3.95,False,Sales,both
+352,Cynthia,Female,74287,10.751,False,Sales,Cynthia,Female,74287,10.751,False,Sales,both
+353,,Male,69906,4.844,,Engineering,,Male,69906,4.844,,Engineering,both
+354,,Male,65078,3.095,,Marketing,,Male,65078,3.095,,Marketing,both
+355,Elizabeth,Female,106406,1.782,True,Legal,Elizabeth,Female,106406,1.782,True,Legal,both
+356,Andrea,Female,115913,12.121,False,Legal,Andrea,Female,115913,12.121,False,Legal,both
+357,Judy,Female,38092,5.668,False,Distribution,Judy,Female,38092,5.668,False,Distribution,both
+358,Russell,Male,121160,7.843,False,Engineering,Russell,Male,121160,7.843,False,Engineering,both
+359,Scott,Male,90429,4.45,False,Product,Scott,Male,90429,4.45,False,Product,both
+360,Sarah,Female,64207,7.824,True,Client Services,Sarah,Female,64207,7.824,True,Client Services,both
+361,Susan,Female,80688,18.892,True,Sales,Susan,Female,80688,18.892,True,Sales,both
+362,Margaret,Female,55044,4.078,False,Sales,Margaret,Female,55044,4.078,False,Sales,both
+363,Joshua,Male,72893,9.555,False,Distribution,Joshua,Male,72893,9.555,False,Distribution,both
+364,Justin,,96978,13.865,False,Finance,Justin,,96978,13.865,False,Finance,both
+365,Juan,Male,97364,3.595,False,Product,Juan,Male,97364,3.595,False,Product,both
+366,Gloria,,140885,1.113,False,Human Resources,Gloria,,140885,1.113,False,Human Resources,both
+367,Jennifer,,58520,16.231,True,Client Services,Jennifer,,58520,16.231,True,Client Services,both
+368,Edward,Male,66067,10.957,True,,Edward,Male,66067,10.957,True,,both
+369,Marilyn,Female,147183,8.748,False,Business Development,Marilyn,Female,147183,8.748,False,Business Development,both
+370,Mary,Female,87721,12.484,False,Product,Mary,Female,87721,12.484,False,Product,both
+371,Linda,Female,144001,2.194,False,Business Development,Linda,Female,144001,2.194,False,Business Development,both
+372,Larry,Male,91133,5.14,False,Sales,Larry,Male,91133,5.14,False,Sales,both
+373,Albert,Male,67827,19.717,True,Engineering,Albert,Male,67827,19.717,True,Engineering,both
+374,Kenneth,Male,81839,12.072,False,Sales,Kenneth,Male,81839,12.072,False,Sales,both
+375,,Female,81444,3.171,,Distribution,,Female,81444,3.171,,Distribution,both
+376,Gregory,,137661,4.805,True,Sales,Gregory,,137661,4.805,True,Sales,both
+377,Brandon,Male,112548,4.664,False,Engineering,Brandon,Male,112548,4.664,False,Engineering,both
+378,Stephen,Male,111249,10.574,True,Human Resources,Stephen,Male,111249,10.574,True,Human Resources,both
+379,Russell,Male,114334,9.669,False,Product,Russell,Male,114334,9.669,False,Product,both
+380,,Female,118906,4.537,,Marketing,,Female,118906,4.537,,Marketing,both
+381,Pamela,,72979,5.66,False,Sales,Pamela,,72979,5.66,False,Sales,both
+382,Scott,Male,64172,10.894,True,Engineering,Scott,Male,64172,10.894,True,Engineering,both
+383,,Female,107024,12.182,,,,Female,107024,12.182,,,both
+384,Carlos,Male,50167,2.362,False,Product,Carlos,Male,50167,2.362,False,Product,both
+385,Jack,Male,106995,15.723,False,Product,Jack,Male,106995,15.723,False,Product,both
+386,Debra,Female,70492,8.895,False,Client Services,Debra,Female,70492,8.895,False,Client Services,both
+387,Phyllis,Female,125881,16.697,False,Sales,Phyllis,Female,125881,16.697,False,Sales,both
+388,Robert,Male,123294,19.894,False,Client Services,Robert,Male,123294,19.894,False,Client Services,both
+389,Gloria,Female,131045,11.312,True,Product,Gloria,Female,131045,11.312,True,Product,both
+390,Sharon,,97635,10.413,True,Client Services,Sharon,,97635,10.413,True,Client Services,both
+391,Barbara,,94493,13.443,True,Sales,Barbara,,94493,13.443,True,Sales,both
+392,Marilyn,Female,140502,9.989,True,Sales,Marilyn,Female,140502,9.989,True,Sales,both
+393,Ralph,Male,106310,4.03,True,Client Services,Ralph,Male,106310,4.03,True,Client Services,both
+394,Harry,,46240,6.976,True,Engineering,Harry,,46240,6.976,True,Engineering,both
+395,Robin,Female,111163,5.025,True,Product,Robin,Female,111163,5.025,True,Product,both
+396,Kathy,Female,93753,7.094,True,Sales,Kathy,Female,93753,7.094,True,Sales,both
+397,Rose,Female,63494,19.385,True,Human Resources,Rose,Female,63494,19.385,True,Human Resources,both
+398,Clarence,Male,116693,13.835,True,Distribution,Clarence,Male,116693,13.835,True,Distribution,both
+399,Doris,Female,85215,7.425,True,Human Resources,Doris,Female,85215,7.425,True,Human Resources,both
+400,Kathryn,Female,86439,7.799,False,Finance,Kathryn,Female,86439,7.799,False,Finance,both
+401,Billy,,62913,18.241,True,Marketing,Billy,,62913,18.241,True,Marketing,both
+402,Norma,Female,38872,9.302,True,Business Development,Norma,Female,38872,9.302,True,Business Development,both
+403,Richard,,124655,14.272,True,Engineering,Richard,,124655,14.272,True,Engineering,both
+404,Craig,Male,113506,19.642,False,Marketing,Craig,Male,113506,19.642,False,Marketing,both
+405,Sarah,,109980,8.86,False,Sales,Sarah,,109980,8.86,False,Sales,both
+406,Sharon,Female,91522,7.564,False,Finance,Sharon,Female,91522,7.564,False,Finance,both
+407,Mary,Female,42214,17.538,True,Business Development,Mary,Female,42214,17.538,True,Business Development,both
+408,Steve,,83159,9.55,True,Distribution,Steve,,83159,9.55,True,Distribution,both
+409,Joe,Male,144082,1.62,True,Client Services,Joe,Male,144082,1.62,True,Client Services,both
+410,Jeremy,Male,47885,19.276,True,Human Resources,Jeremy,Male,47885,19.276,True,Human Resources,both
+411,Ernest,Male,126232,6.191,True,Sales,Ernest,Male,126232,6.191,True,Sales,both
+412,Kevin,Male,134598,11.699,False,Business Development,Kevin,Male,134598,11.699,False,Business Development,both
+413,Jacqueline,Female,66604,14.609,False,Legal,Jacqueline,Female,66604,14.609,False,Legal,both
+414,Johnny,Male,115194,5.861,True,Marketing,Johnny,Male,115194,5.861,True,Marketing,both
+415,Gary,Male,49101,11.9,True,Business Development,Gary,Male,49101,11.9,True,Business Development,both
+416,Shirley,,67811,12.699,False,Finance,Shirley,,67811,12.699,False,Finance,both
+417,,Male,111043,5.966,,Distribution,,Male,111043,5.966,,Distribution,both
+418,Sarah,,37748,9.047,False,Human Resources,Sarah,,37748,9.047,False,Human Resources,both
+419,Julia,Female,36403,2.664,True,Finance,Julia,Female,36403,2.664,True,Finance,both
+420,Dorothy,Female,140136,3.12,True,Business Development,Dorothy,Female,140136,3.12,True,Business Development,both
+421,Justin,Male,121508,19.334,True,Finance,Justin,Male,121508,19.334,True,Finance,both
+422,Kevin,Male,79906,18.021,True,Sales,Kevin,Male,79906,18.021,True,Sales,both
+423,Victor,Male,123144,16.261,True,Product,Victor,Male,123144,16.261,True,Product,both
+424,Deborah,Female,46953,17.436,False,Client Services,Deborah,Female,46953,17.436,False,Client Services,both
+425,Matthew,,79443,14.637,False,Human Resources,Matthew,,79443,14.637,False,Human Resources,both
+426,Alice,Female,51395,2.378,True,Finance,Alice,Female,51395,2.378,True,Finance,both
+427,Todd,Male,134408,3.56,True,Human Resources,Todd,Male,134408,3.56,True,Human Resources,both
+428,Frank,Male,71853,8.037,True,Sales,Frank,Male,71853,8.037,True,Sales,both
+429,Christopher,Male,68028,7.869,True,Finance,Christopher,Male,68028,7.869,True,Finance,both
+430,Rose,Female,149903,5.63,False,Human Resources,Rose,Female,149903,5.63,False,Human Resources,both
+431,Andrea,Female,79123,19.422,False,Distribution,Andrea,Female,79123,19.422,False,Distribution,both
+432,Charles,Male,104014,7.077,False,Legal,Charles,Male,104014,7.077,False,Legal,both
+433,Jessica,,121160,12.993,False,Client Services,Jessica,,121160,12.993,False,Client Services,both
+434,Wanda,Female,65362,7.132,True,Legal,Wanda,Female,65362,7.132,True,Legal,both
+435,Joyce,Female,50701,14.227,True,,Joyce,Female,50701,14.227,True,,both
+436,Billy,Male,144709,10.069,True,Distribution,Billy,Male,144709,10.069,True,Distribution,both
+437,Kathryn,Female,53061,11.864,True,Finance,Kathryn,Female,53061,11.864,True,Finance,both
+438,Denise,Female,36697,11.196,True,Sales,Denise,Female,36697,11.196,True,Sales,both
+439,Jason,Male,69244,6.22,True,,Jason,Male,69244,6.22,True,,both
+440,Nicholas,Male,101036,2.826,True,Human Resources,Nicholas,Male,101036,2.826,True,Human Resources,both
+441,Aaron,Male,52119,11.343,True,Client Services,Aaron,Male,52119,11.343,True,Client Services,both
+442,Louise,Female,46666,1.886,True,Business Development,Louise,Female,46666,1.886,True,Business Development,both
+443,Julie,Female,73437,2.518,True,Finance,Julie,Female,73437,2.518,True,Finance,both
+444,Kathy,Female,86318,18.492,True,Sales,Kathy,Female,86318,18.492,True,Sales,both
+445,,Male,76409,7.008,,Distribution,,Male,76409,7.008,,Distribution,both
+446,Chris,Male,71642,1.496,False,,Chris,Male,71642,1.496,False,,both
+447,Cheryl,Female,67150,15.85,True,Marketing,Cheryl,Female,67150,15.85,True,Marketing,both
+448,Gregory,Male,142208,11.204,True,Engineering,Gregory,Male,142208,11.204,True,Engineering,both
+449,Wayne,Male,81183,17.066,False,Client Services,Wayne,Male,81183,17.066,False,Client Services,both
+450,Beverly,Female,107163,3.665,True,Human Resources,Beverly,Female,107163,3.665,True,Human Resources,both
+451,Willie,Male,55038,19.691,False,Legal,Willie,Male,55038,19.691,False,Legal,both
+452,Terry,,140002,19.49,True,Marketing,Terry,,140002,19.49,True,Marketing,both
+453,Scott,Male,146812,1.965,True,Marketing,Scott,Male,146812,1.965,True,Marketing,both
+454,Annie,Female,40119,4.338,True,Human Resources,Annie,Female,40119,4.338,True,Human Resources,both
+455,,Male,136602,10.429,,Marketing,,Male,136602,10.429,,Marketing,both
+456,Ruth,Female,69579,18.029,True,Human Resources,Ruth,Female,69579,18.029,True,Human Resources,both
+457,Deborah,,101457,6.662,False,Engineering,Deborah,,101457,6.662,False,Engineering,both
+458,Patricia,Female,121232,16.624,False,Legal,Patricia,Female,121232,16.624,False,Legal,both
+459,Albert,Male,102626,15.843,False,Finance,Albert,Male,102626,15.843,False,Finance,both
+460,Charles,,137171,5.574,True,Marketing,Charles,,137171,5.574,True,Marketing,both
+461,Tina,Female,88276,14.248,False,Legal,Tina,Female,88276,14.248,False,Legal,both
+462,Jeremy,Male,43354,13.946,False,Marketing,Jeremy,Male,43354,13.946,False,Marketing,both
+463,Craig,Male,125556,7.996,False,Engineering,Craig,Male,125556,7.996,False,Engineering,both
+464,Jose,Male,59862,3.269,False,Product,Jose,Male,59862,3.269,False,Product,both
+465,Lawrence,Male,74640,18.641,False,Marketing,Lawrence,Male,74640,18.641,False,Marketing,both
+466,Helen,Female,52875,4.188,False,Legal,Helen,Female,52875,4.188,False,Legal,both
+467,Walter,Male,58789,5.461,False,Sales,Walter,Male,58789,5.461,False,Sales,both
+468,Amy,Female,122897,8.222,True,Engineering,Amy,Female,122897,8.222,True,Engineering,both
+469,Janice,Female,136032,10.696,True,Marketing,Janice,Female,136032,10.696,True,Marketing,both
+470,Stephen,Male,141958,9.078,True,Legal,Stephen,Male,141958,9.078,True,Legal,both
+471,Ryan,Male,139917,11.466,False,Distribution,Ryan,Male,139917,11.466,False,Distribution,both
+472,Sharon,Female,147635,14.693,False,Human Resources,Sharon,Female,147635,14.693,False,Human Resources,both
+473,Joshua,Male,68230,8.047,False,Client Services,Joshua,Male,68230,8.047,False,Client Services,both
+474,Clarence,Male,124365,8.457,False,Business Development,Clarence,Male,124365,8.457,False,Business Development,both
+475,Jonathan,Male,104749,11.364,False,Engineering,Jonathan,Male,104749,11.364,False,Engineering,both
+476,Stephanie,Female,122121,7.937,True,Engineering,Stephanie,Female,122121,7.937,True,Engineering,both
+477,Kathy,Female,143541,8.461,False,Human Resources,Kathy,Female,143541,8.461,False,Human Resources,both
+478,Albert,Male,137840,9.705,False,Business Development,Albert,Male,137840,9.705,False,Business Development,both
+479,Michael,Male,73354,18.357,False,Business Development,Michael,Male,73354,18.357,False,Business Development,both
+480,Richard,Male,47647,18.787,True,,Richard,Male,47647,18.787,True,,both
+481,Amy,Female,106249,15.967,False,Sales,Amy,Female,106249,15.967,False,Sales,both
+482,,Female,93847,1.085,,Business Development,,Female,93847,1.085,,Business Development,both
+483,Beverly,,104815,3.38,False,Product,Beverly,,104815,3.38,False,Product,both
+484,,Female,115436,3.099,,Human Resources,,Female,115436,3.099,,Human Resources,both
+485,Joe,Male,50645,11.119,False,Marketing,Joe,Male,50645,11.119,False,Marketing,both
+486,Ashley,Female,142415,1.985,True,Finance,Ashley,Female,142415,1.985,True,Finance,both
+487,Howard,Male,37984,2.021,False,Distribution,Howard,Male,37984,2.021,False,Distribution,both
+488,Cheryl,Female,71751,15.918,False,Business Development,Cheryl,Female,71751,15.918,False,Business Development,both
+489,Robert,Male,135882,19.944,False,Legal,Robert,Male,135882,19.944,False,Legal,both
+490,Sharon,Female,46007,19.731,True,Client Services,Sharon,Female,46007,19.731,True,Client Services,both
+491,Judith,Female,117055,7.461,False,Marketing,Judith,Female,117055,7.461,False,Marketing,both
+492,Nicholas,,58478,6.525,True,Distribution,Nicholas,,58478,6.525,True,Distribution,both
+493,Jerry,Male,121357,18.845,False,Business Development,Jerry,Male,121357,18.845,False,Business Development,both
+494,Craig,Male,44857,13.266,False,Finance,Craig,Male,44857,13.266,False,Finance,both
+495,Barbara,Female,47322,7.25,True,Sales,Barbara,Female,47322,7.25,True,Sales,both
+496,Eugene,Male,81077,2.117,False,Sales,Eugene,Male,81077,2.117,False,Sales,both
+497,Johnny,Male,76394,5.437,True,Marketing,Johnny,Male,76394,5.437,True,Marketing,both
+498,Benjamin,Male,114356,7.123,False,Client Services,Benjamin,Male,114356,7.123,False,Client Services,both
+499,Diana,Female,41831,4.548,False,Business Development,Diana,Female,41831,4.548,False,Business Development,both
+500,Barbara,,90187,14.764,True,Distribution,Barbara,,90187,14.764,True,Distribution,both
+501,Christine,Female,72613,11.126,False,Legal,Christine,Female,72613,11.126,False,Legal,both
+502,Sean,Male,42748,9.765,False,Distribution,Sean,Male,42748,9.765,False,Distribution,both
+503,Sarah,Female,37259,1.763,False,Client Services,Sarah,Female,37259,1.763,False,Client Services,both
+504,Roger,Male,125033,4.887,True,Marketing,Roger,Male,125033,4.887,True,Marketing,both
+505,,Female,38275,10.494,,Distribution,,Female,38275,10.494,,Distribution,both
+506,,Male,71520,13.248,,Engineering,,Male,71520,13.248,,Engineering,both
+507,Donald,Male,106472,6.499,True,Client Services,Donald,Male,106472,6.499,True,Client Services,both
+508,Clarence,Male,103684,18.654,True,Engineering,Clarence,Male,103684,18.654,True,Engineering,both
+509,Scott,Male,96111,15.592,False,Human Resources,Scott,Male,96111,15.592,False,Human Resources,both
+510,Ann,Female,90719,6.22,False,Business Development,Ann,Female,90719,6.22,False,Business Development,both
+511,Frank,Male,140303,17.07,False,Legal,Frank,Male,140303,17.07,False,Legal,both
+512,Joe,Male,62161,8.13,True,Business Development,Joe,Male,62161,8.13,True,Business Development,both
+513,Wanda,Female,78883,19.695,False,,Wanda,Female,78883,19.695,False,,both
+514,Jimmy,Male,63549,19.624,False,,Jimmy,Male,63549,19.624,False,,both
+515,Amy,,63888,18.115,True,Product,Amy,,63888,18.115,True,Product,both
+516,Larry,Male,97370,10.458,False,Sales,Larry,Male,97370,10.458,False,Sales,both
+517,Gloria,Female,66224,15.979,True,Legal,Gloria,Female,66224,15.979,True,Legal,both
+518,Ruth,Female,97915,3.997,True,Human Resources,Ruth,Female,97915,3.997,True,Human Resources,both
+519,Diana,Female,86883,18.003,True,Product,Diana,Female,86883,18.003,True,Product,both
+520,Raymond,Male,37812,3.178,False,Human Resources,Raymond,Male,37812,3.178,False,Human Resources,both
+521,Peter,Male,56580,8.411,True,,Peter,Male,56580,8.411,True,,both
+522,,,83895,17.971,,Engineering,,,83895,17.971,,Engineering,both
+523,Catherine,Female,58047,14.858,True,Distribution,Catherine,Female,58047,14.858,True,Distribution,both
+524,Diane,Female,124889,15.026,True,Sales,Diane,Female,124889,15.026,True,Sales,both
+525,Peter,,118840,14.509,True,Client Services,Peter,,118840,14.509,True,Client Services,both
+526,Steve,Male,67780,9.54,True,Human Resources,Steve,Male,67780,9.54,True,Human Resources,both
+527,Barbara,Female,144677,8.696,False,Finance,Barbara,Female,144677,8.696,False,Finance,both
+528,Helen,,45724,1.022,False,Product,Helen,,45724,1.022,False,Product,both
+529,Jimmy,,86676,7.175,True,Product,Jimmy,,86676,7.175,True,Product,both
+530,Christopher,Male,82401,7.252,False,Client Services,Christopher,Male,82401,7.252,False,Client Services,both
+531,Kathleen,Female,35575,14.595,False,Distribution,Kathleen,Female,35575,14.595,False,Distribution,both
+532,Virginia,Female,123649,10.154,True,Marketing,Virginia,Female,123649,10.154,True,Marketing,both
+533,Lisa,Female,38078,10.28,True,Product,Lisa,Female,38078,10.28,True,Product,both
+534,Earl,Male,52620,13.773,False,Product,Earl,Male,52620,13.773,False,Product,both
+535,Gerald,,133366,12.292,False,Legal,Gerald,,133366,12.292,False,Legal,both
+536,Louise,Female,91462,8.205,False,Marketing,Louise,Female,91462,8.205,False,Marketing,both
+537,Clarence,Male,146589,4.905,True,Business Development,Clarence,Male,146589,4.905,True,Business Development,both
+538,Cynthia,Female,51633,13.472,True,Business Development,Cynthia,Female,51633,13.472,True,Business Development,both
+539,Adam,Male,45181,3.491,False,Human Resources,Adam,Male,45181,3.491,False,Human Resources,both
+540,Justin,Male,62454,3.459,True,Sales,Justin,Male,62454,3.459,True,Sales,both
+541,,Female,84746,4.82,,Finance,,Female,84746,4.82,,Finance,both
+542,Ruby,Female,147362,7.851,True,Engineering,Ruby,Female,147362,7.851,True,Engineering,both
+543,Amanda,Female,80803,14.077,True,Distribution,Amanda,Female,80803,14.077,True,Distribution,both
+544,Anna,Female,117293,2.366,False,Client Services,Anna,Female,117293,2.366,False,Client Services,both
+545,Roger,Male,105689,13.32,True,Marketing,Roger,Male,105689,13.32,True,Marketing,both
+546,Julie,,93302,9.048,True,Product,Julie,,93302,9.048,True,Product,both
+547,Joseph,Male,102555,3.672,True,Product,Joseph,Male,102555,3.672,True,Product,both
+548,Evelyn,Female,51525,10.366,False,Finance,Evelyn,Female,51525,10.366,False,Finance,both
+549,Janice,Female,41190,3.311,True,Sales,Janice,Female,41190,3.311,True,Sales,both
+550,Sara,Female,75484,3.186,False,Finance,Sara,Female,75484,3.186,False,Finance,both
+551,Gregory,Male,82726,16.304,True,Marketing,Gregory,Male,82726,16.304,True,Marketing,both
+552,Philip,Male,122319,19.122,False,Engineering,Philip,Male,122319,19.122,False,Engineering,both
+553,Barbara,Female,127297,11.905,True,Product,Barbara,Female,127297,11.905,True,Product,both
+554,Amanda,Female,109290,13.853,False,Engineering,Amanda,Female,109290,13.853,False,Engineering,both
+555,Phyllis,,99150,6.007,False,Client Services,Phyllis,,99150,6.007,False,Client Services,both
+556,Anne,Female,71930,18.451,True,Product,Anne,Female,71930,18.451,True,Product,both
+557,Arthur,Male,66819,6.639,True,Marketing,Arthur,Male,66819,6.639,True,Marketing,both
+558,Jane,Female,42424,18.115,False,Distribution,Jane,Female,42424,18.115,False,Distribution,both
+559,Linda,Female,51431,13.295,False,Engineering,Linda,Female,51431,13.295,False,Engineering,both
+560,Ashley,Female,120675,6.51,False,Human Resources,Ashley,Female,120675,6.51,False,Human Resources,both
+561,Shawn,Male,96610,2.097,True,Client Services,Shawn,Male,96610,2.097,True,Client Services,both
+562,Kathleen,Female,71430,8.572,False,Engineering,Kathleen,Female,71430,8.572,False,Engineering,both
+563,Sara,,87713,18.863,True,Legal,Sara,,87713,18.863,True,Legal,both
+564,Randy,Male,86723,14.842,False,Engineering,Randy,Male,86723,14.842,False,Engineering,both
+565,Andrew,Male,43414,7.563,True,Client Services,Andrew,Male,43414,7.563,True,Client Services,both
+566,Marilyn,Female,87145,17.33,False,Human Resources,Marilyn,Female,87145,17.33,False,Human Resources,both
+567,Johnny,Male,91124,12.986,True,Distribution,Johnny,Male,91124,12.986,True,Distribution,both
+568,,Female,48141,12.605,,,,Female,48141,12.605,,,both
+569,Susan,Female,90829,19.142,False,Marketing,Susan,Female,90829,19.142,False,Marketing,both
+570,Ruby,Female,101262,6.773,False,Client Services,Ruby,Female,101262,6.773,False,Client Services,both
+571,Kelly,Female,41427,1.431,False,Product,Kelly,Female,41427,1.431,False,Product,both
+572,Jonathan,Male,56993,18.623,False,Marketing,Jonathan,Male,56993,18.623,False,Marketing,both
+573,Raymond,Male,114244,16.69,False,Human Resources,Raymond,Male,114244,16.69,False,Human Resources,both
+574,Kimberly,Female,81800,5.435,True,,Kimberly,Female,81800,5.435,True,,both
+575,,Female,118736,7.421,,Client Services,,Female,118736,7.421,,Client Services,both
+576,John,Male,66077,5.809,True,Product,John,Male,66077,5.809,True,Product,both
+577,Michael,Male,35013,14.879,False,Product,Michael,Male,35013,14.879,False,Product,both
+578,Jerry,Male,98393,11.393,False,Client Services,Jerry,Male,98393,11.393,False,Client Services,both
+579,Amanda,Female,107111,1.438,True,Product,Amanda,Female,107111,1.438,True,Product,both
+580,Harold,Male,65673,1.187,True,Legal,Harold,Male,65673,1.187,True,Legal,both
+581,Harry,Male,65482,18.089,False,,Harry,Male,65482,18.089,False,,both
+582,Ernest,Male,81919,15.118,False,Marketing,Ernest,Male,81919,15.118,False,Marketing,both
+583,Harry,Male,59277,10.2,False,Finance,Harry,Male,59277,10.2,False,Finance,both
+584,Diane,Female,49501,13.506,False,Business Development,Diane,Female,49501,13.506,False,Business Development,both
+585,Jack,Male,70367,18.266,True,Legal,Jack,Male,70367,18.266,True,Legal,both
+586,Shirley,Female,132156,2.754,False,Marketing,Shirley,Female,132156,2.754,False,Marketing,both
+587,Rose,Female,56961,7.585,False,Marketing,Rose,Female,56961,7.585,False,Marketing,both
+588,Cheryl,Female,98841,8.945,True,Client Services,Cheryl,Female,98841,8.945,True,Client Services,both
+589,Cynthia,Female,78226,2.419,False,Human Resources,Cynthia,Female,78226,2.419,False,Human Resources,both
+590,Sandra,Female,116931,9.657,True,Human Resources,Sandra,Female,116931,9.657,True,Human Resources,both
+591,Andrea,Female,87575,13.346,True,Business Development,Andrea,Female,87575,13.346,True,Business Development,both
+592,Rachel,Female,110924,7.808,False,Distribution,Rachel,Female,110924,7.808,False,Distribution,both
+593,Justin,Male,78351,15.221,False,Sales,Justin,Male,78351,15.221,False,Sales,both
+594,Marie,Female,125574,4.644,False,Sales,Marie,Female,125574,4.644,False,Sales,both
+595,Louis,Male,95198,2.075,False,Business Development,Louis,Male,95198,2.075,False,Business Development,both
+596,Nancy,Female,121006,3.512,True,Finance,Nancy,Female,121006,3.512,True,Finance,both
+597,Mark,Male,95728,6.752,True,Business Development,Mark,Male,95728,6.752,True,Business Development,both
+598,Teresa,Female,69740,8.294,False,Distribution,Teresa,Female,69740,8.294,False,Distribution,both
+599,Frances,Female,91996,11.506,False,Product,Frances,Female,91996,11.506,False,Product,both
+600,,Female,98385,10.925,,Human Resources,,Female,98385,10.925,,Human Resources,both
+601,Barbara,,90556,15.749,True,Distribution,Barbara,,90556,15.749,True,Distribution,both
+602,Christine,,50366,9.862,True,Marketing,Christine,,50366,9.862,True,Marketing,both
+603,Bobby,,84232,15.704,True,Engineering,Bobby,,84232,15.704,True,Engineering,both
+604,Carl,,100888,12.49,True,Business Development,Carl,,100888,12.49,True,Business Development,both
+605,Bruce,Male,141335,15.427,True,Engineering,Bruce,Male,141335,15.427,True,Engineering,both
+606,Rose,Female,97691,2.142,False,Client Services,Rose,Female,97691,2.142,False,Client Services,both
+607,Mildred,Female,47266,10.256,False,Client Services,Mildred,Female,47266,10.256,False,Client Services,both
+608,,Male,139754,12.74,,Sales,,Male,139754,12.74,,Sales,both
+609,,Female,116236,17.274,,Engineering,,Female,116236,17.274,,Engineering,both
+610,Todd,Male,103405,15.91,False,Sales,Todd,Male,103405,15.91,False,Sales,both
+611,Alan,Male,41453,10.084,False,Product,Alan,Male,41453,10.084,False,Product,both
+612,Elizabeth,,52730,12.525,False,Marketing,Elizabeth,,52730,12.525,False,Marketing,both
+613,Julie,,60361,7.099,True,Distribution,Julie,,60361,7.099,True,Distribution,both
+614,Teresa,,63103,11.378,False,Finance,Teresa,,63103,11.378,False,Finance,both
+615,Eric,Male,65168,11.513,False,Distribution,Eric,Male,65168,11.513,False,Distribution,both
+616,Edward,Male,73105,6.083,True,Engineering,Edward,Male,73105,6.083,True,Engineering,both
+617,Kimberly,Female,37916,12.929,True,Distribution,Kimberly,Female,37916,12.929,True,Distribution,both
+618,Kathy,Female,45682,1.451,True,Marketing,Kathy,Female,45682,1.451,True,Marketing,both
+619,Peter,Male,69297,1.268,False,Finance,Peter,Male,69297,1.268,False,Finance,both
+620,Beverly,Female,59070,19.064,True,Engineering,Beverly,Female,59070,19.064,True,Engineering,both
+621,Ralph,Male,81215,8.4,False,Finance,Ralph,Male,81215,8.4,False,Finance,both
+622,Justin,Male,128036,18.824,False,Client Services,Justin,Male,128036,18.824,False,Client Services,both
+623,Irene,Female,89780,8.999,True,Sales,Irene,Female,89780,8.999,True,Sales,both
+624,Irene,Female,125018,9.601,True,Legal,Irene,Female,125018,9.601,True,Legal,both
+625,Jeremy,Male,133033,12.2,False,Sales,Jeremy,Male,133033,12.2,False,Sales,both
+626,Cynthia,Female,82408,8.701,True,Marketing,Cynthia,Female,82408,8.701,True,Marketing,both
+627,,Female,131755,2.93,,,,Female,131755,2.93,,,both
+628,Anne,Female,128305,16.636,False,Marketing,Anne,Female,128305,16.636,False,Marketing,both
+629,,,147309,1.702,,Distribution,,,147309,1.702,,Distribution,both
+630,Debra,Female,74911,19.513,False,Marketing,Debra,Female,74911,19.513,False,Marketing,both
+631,Michael,Male,47079,2.617,False,Legal,Michael,Male,47079,2.617,False,Legal,both
+632,Jason,,82873,1.869,False,Client Services,Jason,,82873,1.869,False,Client Services,both
+633,Rebecca,Female,134673,6.878,False,Engineering,Rebecca,Female,134673,6.878,False,Engineering,both
+634,Andrea,Female,123591,6.5,True,Engineering,Andrea,Female,123591,6.5,True,Engineering,both
+635,Carl,Male,75598,19.289,False,,Carl,Male,75598,19.289,False,,both
+636,Randy,Male,89831,13.047,True,,Randy,Male,89831,13.047,True,,both
+637,Marilyn,Female,92430,2.924,False,Engineering,Marilyn,Female,92430,2.924,False,Engineering,both
+638,Wayne,Male,126956,18.396,False,Human Resources,Wayne,Male,126956,18.396,False,Human Resources,both
+639,Frances,Female,112467,1.433,False,Business Development,Frances,Female,112467,1.433,False,Business Development,both
+640,Amanda,,46665,19.391,True,Client Services,Amanda,,46665,19.391,True,Client Services,both
+641,Kathleen,Female,42553,3.756,True,Distribution,Kathleen,Female,42553,3.756,True,Distribution,both
+642,Amanda,Female,102081,5.203,False,Sales,Amanda,Female,102081,5.203,False,Sales,both
+643,Amanda,,135118,15.108,False,Finance,Amanda,,135118,15.108,False,Finance,both
+644,Shawn,Male,71975,9.77,False,Human Resources,Shawn,Male,71975,9.77,False,Human Resources,both
+645,Katherine,Female,149908,18.912,False,Finance,Katherine,Female,149908,18.912,False,Finance,both
+646,Anna,,45418,10.162,False,Marketing,Anna,,45418,10.162,False,Marketing,both
+647,Elizabeth,Female,79145,19.78,False,Finance,Elizabeth,Female,79145,19.78,False,Finance,both
+648,Donald,Male,122920,5.32,False,,Donald,Male,122920,5.32,False,,both
+649,Gregory,Male,128031,15.857,True,Business Development,Gregory,Male,128031,15.857,True,Business Development,both
+650,Ruth,Female,59969,14.064,True,Finance,Ruth,Female,59969,14.064,True,Finance,both
+651,Cynthia,Female,35381,11.749,False,Finance,Cynthia,Female,35381,11.749,False,Finance,both
+652,Deborah,Female,113129,17.371,False,Client Services,Deborah,Female,113129,17.371,False,Client Services,both
+653,Willie,Male,141932,1.017,True,Engineering,Willie,Male,141932,1.017,True,Engineering,both
+654,Debra,Female,42296,16.922,False,Product,Debra,Female,42296,16.922,False,Product,both
+655,Carl,Male,63395,11.411,False,Legal,Carl,Male,63395,11.411,False,Legal,both
+656,Walter,Male,125382,13.613,True,Client Services,Walter,Male,125382,13.613,True,Client Services,both
+657,Lisa,Female,113592,17.108,True,Marketing,Lisa,Female,113592,17.108,True,Marketing,both
+658,Rebecca,Female,46750,11.367,True,Sales,Rebecca,Female,46750,11.367,True,Sales,both
+659,Jessica,Female,90285,13.591,True,Client Services,Jessica,Female,90285,13.591,True,Client Services,both
+660,Steve,,53692,4.785,True,Marketing,Steve,,53692,4.785,True,Marketing,both
+661,Mary,,100341,6.662,False,Distribution,Mary,,100341,6.662,False,Distribution,both
+662,Craig,Male,123876,4.225,False,Engineering,Craig,Male,123876,4.225,False,Engineering,both
+663,Katherine,Female,41643,4.659,True,Distribution,Katherine,Female,41643,4.659,True,Distribution,both
+664,Andrea,Female,113760,12.866,True,Distribution,Andrea,Female,113760,12.866,True,Distribution,both
+665,Timothy,Male,49473,12.463,False,Legal,Timothy,Male,49473,12.463,False,Legal,both
+666,Anthony,Male,146141,3.645,True,Distribution,Anthony,Male,146141,3.645,True,Distribution,both
+667,Harold,,79459,7.776,True,Business Development,Harold,,79459,7.776,True,Business Development,both
+668,Douglas,,104496,14.771,True,Marketing,Douglas,,104496,14.771,True,Marketing,both
+669,James,Male,67789,17.105,True,Legal,James,Male,67789,17.105,True,Legal,both
+670,Joseph,,86564,11.879,True,,Joseph,,86564,11.879,True,,both
+671,Martha,Female,135758,14.782,True,Client Services,Martha,Female,135758,14.782,True,Client Services,both
+672,Laura,Female,84672,3.96,False,Distribution,Laura,Female,84672,3.96,False,Distribution,both
+673,Robert,Male,111580,10.982,False,Human Resources,Robert,Male,111580,10.982,False,Human Resources,both
+674,Ralph,Male,50455,16.248,False,Business Development,Ralph,Male,50455,16.248,False,Business Development,both
+675,,Male,88733,1.932,,Human Resources,,Male,88733,1.932,,Human Resources,both
+676,Diane,Female,130577,12.791,False,Marketing,Diane,Female,130577,12.791,False,Marketing,both
+677,Annie,Female,138925,9.801,True,Marketing,Annie,Female,138925,9.801,True,Marketing,both
+678,Jacqueline,Female,62371,15.77,True,Client Services,Jacqueline,Female,62371,15.77,True,Client Services,both
+679,Brenda,Female,87715,2.675,False,Product,Brenda,Female,87715,2.675,False,Product,both
+680,Lori,Female,66029,3.345,True,Client Services,Lori,Female,66029,3.345,True,Client Services,both
+681,Albert,Male,86818,14.301,True,Engineering,Albert,Male,86818,14.301,True,Engineering,both
+682,Frank,Male,75147,17.398,False,Product,Frank,Male,75147,17.398,False,Product,both
+683,Deborah,Female,105573,5.268,True,Product,Deborah,Female,105573,5.268,True,Product,both
+684,Robin,,41230,6.611,True,Distribution,Robin,,41230,6.611,True,Distribution,both
+685,Alice,Female,117787,10.485,False,,Alice,Female,117787,10.485,False,,both
+686,,Male,88086,19.387,,Finance,,Male,88086,19.387,,Finance,both
+687,Paul,,91462,18.704,False,Finance,Paul,,91462,18.704,False,Finance,both
+688,,Male,139959,8.992,,Distribution,,Male,139959,8.992,,Distribution,both
+689,Brian,Male,93901,17.821,True,Legal,Brian,Male,93901,17.821,True,Legal,both
+690,Julie,,50529,17.263,False,Finance,Julie,,50529,17.263,False,Finance,both
+691,Bruce,Male,134988,13.926,True,Sales,Bruce,Male,134988,13.926,True,Sales,both
+692,Joan,Female,120941,3.694,True,Finance,Joan,Female,120941,3.694,True,Finance,both
+693,Harold,Male,118753,8.162,False,Sales,Harold,Male,118753,8.162,False,Sales,both
+694,Alice,Female,92799,2.782,False,Sales,Alice,Female,92799,2.782,False,Sales,both
+695,Barbara,Female,85718,13.326,False,Client Services,Barbara,Female,85718,13.326,False,Client Services,both
+696,Sarah,Female,109517,5.146,False,Human Resources,Sarah,Female,109517,5.146,False,Human Resources,both
+697,Samuel,Male,85550,11.593,True,Marketing,Samuel,Male,85550,11.593,True,Marketing,both
+698,,Male,136655,9.801,,Distribution,,Male,136655,9.801,,Distribution,both
+699,Barbara,,43312,8.218,True,Legal,Barbara,,43312,8.218,True,Legal,both
+700,Amy,,102839,10.385,True,Distribution,Amy,,102839,10.385,True,Distribution,both
+701,Frank,Male,78891,7.927,True,Distribution,Frank,Male,78891,7.927,True,Distribution,both
+702,Robin,,93201,11.712,True,Legal,Robin,,93201,11.712,True,Legal,both
+703,Debra,Female,84693,6.976,True,Finance,Debra,Female,84693,6.976,True,Finance,both
+704,Brandon,,73587,9.769,True,Human Resources,Brandon,,73587,9.769,True,Human Resources,both
+705,Thomas,Male,65251,11.211,False,Distribution,Thomas,Male,65251,11.211,False,Distribution,both
+706,Harry,Male,129148,15.193,True,Engineering,Harry,Male,129148,15.193,True,Engineering,both
+707,Todd,Male,128175,18.473,True,,Todd,Male,128175,18.473,True,,both
+708,Patricia,Female,75825,7.839,False,Engineering,Patricia,Female,75825,7.839,False,Engineering,both
+709,Steve,Male,51821,1.197,True,Legal,Steve,Male,51821,1.197,True,Legal,both
+710,,Male,60411,12.048,,Human Resources,,Male,60411,12.048,,Human Resources,both
+711,Edward,Male,58327,17.095,True,Finance,Edward,Male,58327,17.095,True,Finance,both
+712,Karen,Female,46478,16.552,False,Engineering,Karen,Female,46478,16.552,False,Engineering,both
+713,Martin,,123963,15.745,True,Engineering,Martin,,123963,15.745,True,Engineering,both
+714,Ann,Female,79796,9.851,False,Distribution,Ann,Female,79796,9.851,False,Distribution,both
+715,Jonathan,Male,83809,12.922,False,Distribution,Jonathan,Male,83809,12.922,False,Distribution,both
+716,Peter,Male,77933,13.132,True,Engineering,Peter,Male,77933,13.132,True,Engineering,both
+717,Eric,Male,51070,13.806,True,Business Development,Eric,Male,51070,13.806,True,Business Development,both
+718,Jason,,97480,11.518,False,Human Resources,Jason,,97480,11.518,False,Human Resources,both
+719,Terry,Male,58357,7.969,False,Engineering,Terry,Male,58357,7.969,False,Engineering,both
+720,John,Male,67165,13.001,False,Engineering,John,Male,67165,13.001,False,Engineering,both
+721,Marie,Female,145988,18.685,True,Human Resources,Marie,Female,145988,18.685,True,Human Resources,both
+722,Harold,Male,147417,11.626,True,Business Development,Harold,Male,147417,11.626,True,Business Development,both
+723,Joshua,Male,95003,5.197,True,Marketing,Joshua,Male,95003,5.197,True,Marketing,both
+724,Brandon,,144187,11.416,True,Legal,Brandon,,144187,11.416,True,Legal,both
+725,Andrea,Female,37888,13.47,False,Engineering,Andrea,Female,37888,13.47,False,Engineering,both
+726,Jeremy,Male,131513,1.876,True,Finance,Jeremy,Male,131513,1.876,True,Finance,both
+727,Daniel,Male,77287,13.0,True,,Daniel,Male,77287,13.0,True,,both
+728,Roy,Male,46875,12.942,True,Sales,Roy,Male,46875,12.942,True,Sales,both
+729,Dorothy,Female,82744,19.111,True,Client Services,Dorothy,Female,82744,19.111,True,Client Services,both
+730,Steven,Male,43252,18.892,False,Client Services,Steven,Male,43252,18.892,False,Client Services,both
+731,Nicole,Female,66047,18.674,True,Marketing,Nicole,Female,66047,18.674,True,Marketing,both
+732,Ann,Female,118431,12.772,True,Finance,Ann,Female,118431,12.772,True,Finance,both
+733,Henry,Male,59943,1.432,False,Finance,Henry,Male,59943,1.432,False,Finance,both
+734,,Male,136681,3.655,,Business Development,,Male,136681,3.655,,Business Development,both
+735,,Female,138807,1.4,,Human Resources,,Female,138807,1.4,,Human Resources,both
+736,Barbara,Female,82884,6.837,True,Business Development,Barbara,Female,82884,6.837,True,Business Development,both
+737,Judy,Female,48668,11.716,True,Product,Judy,Female,48668,11.716,True,Product,both
+738,Lawrence,Male,122971,14.618,False,Product,Lawrence,Male,122971,14.618,False,Product,both
+739,Joseph,Male,107050,12.737,False,Business Development,Joseph,Male,107050,12.737,False,Business Development,both
+740,Carlos,Male,138598,14.737,False,Sales,Carlos,Male,138598,14.737,False,Sales,both
+741,Russell,,149456,3.533,False,Marketing,Russell,,149456,3.533,False,Marketing,both
+742,Jane,Female,128540,15.941,False,Legal,Jane,Female,128540,15.941,False,Legal,both
+743,Martin,Male,61117,2.844,False,Client Services,Martin,Male,61117,2.844,False,Client Services,both
+744,Steven,Male,100949,13.813,True,Human Resources,Steven,Male,100949,13.813,True,Human Resources,both
+745,Judy,,46829,5.19,True,Finance,Judy,,46829,5.19,True,Finance,both
+746,James,Male,69111,14.625,True,Business Development,James,Male,69111,14.625,True,Business Development,both
+747,Gloria,Female,46602,1.027,True,Business Development,Gloria,Female,46602,1.027,True,Business Development,both
+748,Ernest,Male,61181,16.559,False,Business Development,Ernest,Male,61181,16.559,False,Business Development,both
+749,Martha,Female,94963,19.626,True,Business Development,Martha,Female,94963,19.626,True,Business Development,both
+750,Janet,,85789,9.712,False,Legal,Janet,,85789,9.712,False,Legal,both
+751,Louis,,145274,16.379,False,Product,Louis,,145274,16.379,False,Product,both
+752,Tina,Female,102841,3.369,False,Client Services,Tina,Female,102841,3.369,False,Client Services,both
+753,Henry,Male,49665,18.338,False,Business Development,Henry,Male,49665,18.338,False,Business Development,both
+754,Antonio,Male,41928,5.478,True,,Antonio,Male,41928,5.478,True,,both
+755,Lisa,Female,128042,2.03,True,Legal,Lisa,Female,128042,2.03,True,Legal,both
+756,Denise,Female,86150,3.997,False,Client Services,Denise,Female,86150,3.997,False,Client Services,both
+757,Stephen,Male,121816,10.615,True,Distribution,Stephen,Male,121816,10.615,True,Distribution,both
+758,Benjamin,Male,123409,7.783,False,Product,Benjamin,Male,123409,7.783,False,Product,both
+759,Carl,,98295,7.617,True,Legal,Carl,,98295,7.617,True,Legal,both
+760,Ruth,Female,59678,10.895,False,Distribution,Ruth,Female,59678,10.895,False,Distribution,both
+761,Shawn,Male,57871,4.02,True,Human Resources,Shawn,Male,57871,4.02,True,Human Resources,both
+762,Jennifer,Female,132084,10.006,True,Engineering,Jennifer,Female,132084,10.006,True,Engineering,both
+763,Terry,Male,35633,3.947,True,Distribution,Terry,Male,35633,3.947,True,Distribution,both
+764,Jacqueline,Female,125298,3.019,True,Legal,Jacqueline,Female,125298,3.019,True,Legal,both
+765,Roger,Male,115582,15.343,True,Sales,Roger,Male,115582,15.343,True,Sales,both
+766,Alice,,148339,11.479,True,Finance,Alice,,148339,11.479,True,Finance,both
+767,Justin,Male,112975,9.699,False,Human Resources,Justin,Male,112975,9.699,False,Human Resources,both
+768,Janet,Female,36927,18.769,False,Client Services,Janet,Female,36927,18.769,False,Client Services,both
+769,Robin,Female,70248,9.66,True,Sales,Robin,Female,70248,9.66,True,Sales,both
+770,Samuel,,141305,9.849,True,Marketing,Samuel,,141305,9.849,True,Marketing,both
+771,Katherine,Female,72002,13.178,True,Product,Katherine,Female,72002,13.178,True,Product,both
+772,Peter,Male,102577,12.026,True,Product,Peter,Male,102577,12.026,True,Product,both
+773,Lillian,Female,113554,18.018,True,Business Development,Lillian,Female,113554,18.018,True,Business Development,both
+774,,Male,47176,10.736,,Finance,,Male,47176,10.736,,Finance,both
+775,,Female,106428,10.867,,,,Female,106428,10.867,,,both
+776,Rose,Female,75181,6.06,True,Finance,Rose,Female,75181,6.06,True,Finance,both
+777,Bobby,Male,79047,18.784,False,Human Resources,Bobby,Male,79047,18.784,False,Human Resources,both
+778,Kimberly,Female,52970,4.513,False,Sales,Kimberly,Female,52970,4.513,False,Sales,both
+779,Antonio,Male,137979,5.266,False,Distribution,Antonio,Male,137979,5.266,False,Distribution,both
+780,Doris,Female,114360,17.799,True,Business Development,Doris,Female,114360,17.799,True,Business Development,both
+781,Steven,Male,110306,16.843,True,Human Resources,Steven,Male,110306,16.843,True,Human Resources,both
+782,Lawrence,Male,46378,9.127,False,,Lawrence,Male,46378,9.127,False,,both
+783,,Male,74104,17.68,,Client Services,,Male,74104,17.68,,Client Services,both
+784,,,132505,13.592,,Product,,,132505,13.592,,Product,both
+785,Stephanie,Female,96649,3.453,False,Sales,Stephanie,Female,96649,3.453,False,Sales,both
+786,,Female,57811,8.941,,Marketing,,Female,57811,8.941,,Marketing,both
+787,Sandra,Female,111468,2.58,True,Product,Sandra,Female,111468,2.58,True,Product,both
+788,Kevin,Male,141498,4.135,True,Sales,Kevin,Male,141498,4.135,True,Sales,both
+789,Michelle,,124441,16.353,False,Business Development,Michelle,,124441,16.353,False,Business Development,both
+790,Lisa,Female,40121,6.293,False,Product,Lisa,Female,40121,6.293,False,Product,both
+791,Fred,Male,129712,11.058,False,Finance,Fred,Male,129712,11.058,False,Finance,both
+792,Joseph,Male,126010,19.601,False,Legal,Joseph,Male,126010,19.601,False,Legal,both
+793,Anne,,122762,9.564,False,Distribution,Anne,,122762,9.564,False,Distribution,both
+794,Andrea,Female,149105,13.707,True,Distribution,Andrea,Female,149105,13.707,True,Distribution,both
+795,Nicole,Female,44021,10.286,False,,Nicole,Female,44021,10.286,False,,both
+796,Theresa,,42025,3.319,True,Human Resources,Theresa,,42025,3.319,True,Human Resources,both
+797,Catherine,Female,59970,12.801,False,Client Services,Catherine,Female,59970,12.801,False,Client Services,both
+798,Rose,Female,145001,19.85,False,Engineering,Rose,Female,145001,19.85,False,Engineering,both
+799,Lawrence,Male,102589,17.952,True,Marketing,Lawrence,Male,102589,17.952,True,Marketing,both
+800,Raymond,Male,47529,2.712,True,Product,Raymond,Male,47529,2.712,True,Product,both
+801,Clarence,Male,148941,11.517,False,Product,Clarence,Male,148941,11.517,False,Product,both
+802,Ryan,Male,91109,17.499,True,Human Resources,Ryan,Male,91109,17.499,True,Human Resources,both
+803,Jane,Female,51923,13.623,False,Business Development,Jane,Female,51923,13.623,False,Business Development,both
+804,Lois,Female,53954,19.075,False,Product,Lois,Female,53954,19.075,False,Product,both
+805,Shawn,Male,39335,10.664,False,Distribution,Shawn,Male,39335,10.664,False,Distribution,both
+806,Thomas,Male,111371,15.081,True,Engineering,Thomas,Male,111371,15.081,True,Engineering,both
+807,Kathryn,Female,86676,6.081,False,Sales,Kathryn,Female,86676,6.081,False,Sales,both
+808,Mary,Female,115057,2.089,False,Finance,Mary,Female,115057,2.089,False,Finance,both
+809,Julie,Female,145357,3.459,False,Engineering,Julie,Female,145357,3.459,False,Engineering,both
+810,George,Male,36749,19.754,False,Finance,George,Male,36749,19.754,False,Finance,both
+811,Ralph,Male,89854,7.227,False,Business Development,Ralph,Male,89854,7.227,False,Business Development,both
+812,Judith,Female,134048,6.818,True,Marketing,Judith,Female,134048,6.818,True,Marketing,both
+813,,Male,141311,5.478,,Product,,Male,141311,5.478,,Product,both
+814,Evelyn,Female,123621,19.767,True,Marketing,Evelyn,Female,123621,19.767,True,Marketing,both
+815,Rachel,Female,54941,3.221,True,Distribution,Rachel,Female,54941,3.221,True,Distribution,both
+816,Maria,,106562,4.0,False,Human Resources,Maria,,106562,4.0,False,Human Resources,both
+817,Kelly,Female,39371,4.068,False,Engineering,Kelly,Female,39371,4.068,False,Engineering,both
+818,Ruby,Female,83112,4.083,False,Marketing,Ruby,Female,83112,4.083,False,Marketing,both
+819,Ann,Female,96941,10.048,True,Distribution,Ann,Female,96941,10.048,True,Distribution,both
+820,Kenneth,Male,47232,17.862,True,Legal,Kenneth,Male,47232,17.862,True,Legal,both
+821,William,Male,54058,5.182,True,Human Resources,William,Male,54058,5.182,True,Human Resources,both
+822,,Female,80399,12.254,,Distribution,,Female,80399,12.254,,Distribution,both
+823,Deborah,Female,118043,7.266,True,Business Development,Deborah,Female,118043,7.266,True,Business Development,both
+824,,Male,109411,9.494,,Engineering,,Male,109411,9.494,,Engineering,both
+825,Julia,Female,97566,2.147,False,Marketing,Julia,Female,97566,2.147,False,Marketing,both
+826,Robert,,69267,5.89,True,Sales,Robert,,69267,5.89,True,Sales,both
+827,,,87103,5.665,,,,,87103,5.665,,,both
+828,Jesse,,98811,7.487,False,Legal,Jesse,,98811,7.487,False,Legal,both
+829,Cynthia,Female,149684,7.864,False,Product,Cynthia,Female,149684,7.864,False,Product,both
+830,Johnny,Male,71383,2.097,True,Human Resources,Johnny,Male,71383,2.097,True,Human Resources,both
+831,Michael,Male,81206,19.908,True,Distribution,Michael,Male,81206,19.908,True,Distribution,both
+832,Kenneth,Male,69112,7.588,True,Finance,Kenneth,Male,69112,7.588,True,Finance,both
+833,Keith,Male,120672,19.467,False,Legal,Keith,Male,120672,19.467,False,Legal,both
+834,Gerald,Male,96511,9.331,False,Human Resources,Gerald,Male,96511,9.331,False,Human Resources,both
+835,Carl,,49325,2.071,True,Business Development,Carl,,49325,2.071,True,Business Development,both
+836,Douglas,Male,132175,2.28,False,Engineering,Douglas,Male,132175,2.28,False,Engineering,both
+837,Carolyn,Female,118037,13.492,False,Finance,Carolyn,Female,118037,13.492,False,Finance,both
+838,Joseph,Male,139570,15.804,True,Finance,Joseph,Male,139570,15.804,True,Finance,both
+839,Billy,Male,115280,9.153,False,Distribution,Billy,Male,115280,9.153,False,Distribution,both
+840,Joyce,Female,51065,16.807,False,Human Resources,Joyce,Female,51065,16.807,False,Human Resources,both
+841,Lillian,Female,103854,4.924,True,Distribution,Lillian,Female,103854,4.924,True,Distribution,both
+842,Ruby,Female,48354,19.501,False,Business Development,Ruby,Female,48354,19.501,False,Business Development,both
+843,Sandra,Female,132327,19.264,False,Product,Sandra,Female,132327,19.264,False,Product,both
+844,Louise,Female,106362,8.965,False,Sales,Louise,Female,106362,8.965,False,Sales,both
+845,Maria,,148857,8.738,False,Legal,Maria,,148857,8.738,False,Legal,both
+846,Brenda,Female,131131,11.682,False,Client Services,Brenda,Female,131131,11.682,False,Client Services,both
+847,Stephen,Male,129663,15.574,False,Human Resources,Stephen,Male,129663,15.574,False,Human Resources,both
+848,Nicole,,41449,4.707,False,Finance,Nicole,,41449,4.707,False,Finance,both
+849,Bobby,Male,93368,2.88,True,Product,Bobby,Male,93368,2.88,True,Product,both
+850,Ernest,Male,53335,9.192,False,Product,Ernest,Male,53335,9.192,False,Product,both
+851,Charles,Male,148291,6.002,False,,Charles,Male,148291,6.002,False,,both
+852,Bobby,Male,147842,16.158,True,,Bobby,Male,147842,16.158,True,,both
+853,Diana,Female,105066,17.343,True,Business Development,Diana,Female,105066,17.343,True,Business Development,both
+854,Mildred,Female,139284,11.39,True,,Mildred,Female,139284,11.39,True,,both
+855,Harry,Male,63046,10.411,False,Finance,Harry,Male,63046,10.411,False,Finance,both
+856,Phillip,,89700,2.277,True,,Phillip,,89700,2.277,True,,both
+857,Bonnie,,108946,12.211,False,Finance,Bonnie,,108946,12.211,False,Finance,both
+858,Marie,Female,98406,7.943,True,Product,Marie,Female,98406,7.943,True,Product,both
+859,Sean,Male,108581,9.634,False,Human Resources,Sean,Male,108581,9.634,False,Human Resources,both
+860,Robin,Female,41808,19.239,False,Business Development,Robin,Female,41808,19.239,False,Business Development,both
+861,Phillip,Male,36837,14.66,False,Marketing,Phillip,Male,36837,14.66,False,Marketing,both
+862,Jerry,Male,140850,18.855,False,Finance,Jerry,Male,140850,18.855,False,Finance,both
+863,Ronald,Male,50426,18.536,True,Sales,Ronald,Male,50426,18.536,True,Sales,both
+864,Phillip,Male,134120,6.842,False,Human Resources,Phillip,Male,134120,6.842,False,Human Resources,both
+865,Ryan,Male,57292,6.01,False,,Ryan,Male,57292,6.01,False,,both
+866,Karen,Female,80633,16.306,False,Legal,Karen,Female,80633,16.306,False,Legal,both
+867,Bonnie,Female,131943,14.249,False,Client Services,Bonnie,Female,131943,14.249,False,Client Services,both
+868,Earl,Male,48046,7.737,False,Marketing,Earl,Male,48046,7.737,False,Marketing,both
+869,Katherine,Female,97443,13.657,False,Product,Katherine,Female,97443,13.657,False,Product,both
+870,Matthew,Male,135352,7.986,True,Business Development,Matthew,Male,135352,7.986,True,Business Development,both
+871,Cynthia,,107816,18.751,False,Marketing,Cynthia,,107816,18.751,False,Marketing,both
+872,Gerald,Male,96329,2.469,True,Engineering,Gerald,Male,96329,2.469,True,Engineering,both
+873,Brenda,Female,73749,19.332,False,Business Development,Brenda,Female,73749,19.332,False,Business Development,both
+874,Jason,Male,75607,4.299,True,Sales,Jason,Male,75607,4.299,True,Sales,both
+875,Melissa,Female,98858,3.525,True,Human Resources,Melissa,Female,98858,3.525,True,Human Resources,both
+876,Beverly,Female,76485,9.212,True,Engineering,Beverly,Female,76485,9.212,True,Engineering,both
+877,Terry,,41238,8.219,False,Marketing,Terry,,41238,8.219,False,Marketing,both
+878,,Male,114896,13.823,,Client Services,,Male,114896,13.823,,Client Services,both
+879,Jacqueline,Female,125418,8.064,False,Distribution,Jacqueline,Female,125418,8.064,False,Distribution,both
+880,Amy,Female,75415,19.132,False,Client Services,Amy,Female,75415,19.132,False,Client Services,both
+881,Robert,,90998,8.382,False,Finance,Robert,,90998,8.382,False,Finance,both
+882,Ruby,Female,142868,6.318,False,Marketing,Ruby,Female,142868,6.318,False,Marketing,both
+883,Sara,,135990,14.344,True,Distribution,Sara,,135990,14.344,True,Distribution,both
+884,Kathryn,Female,57300,18.015,False,Marketing,Kathryn,Female,57300,18.015,False,Marketing,both
+885,Lisa,Female,73706,18.53,False,Finance,Lisa,Female,73706,18.53,False,Finance,both
+886,Juan,Male,85871,9.16,False,Product,Juan,Male,85871,9.16,False,Product,both
+887,Anthony,Male,96795,14.837,False,Sales,Anthony,Male,96795,14.837,False,Sales,both
+888,David,Male,92242,15.407,False,Legal,David,Male,92242,15.407,False,Legal,both
+889,Marilyn,Female,115149,11.934,True,Legal,Marilyn,Female,115149,11.934,True,Legal,both
+890,Margaret,Female,126924,1.552,True,Finance,Margaret,Female,126924,1.552,True,Finance,both
+891,,Male,145329,7.1,,Finance,,Male,145329,7.1,,Finance,both
+892,Timothy,Male,92587,8.475,False,Finance,Timothy,Male,92587,8.475,False,Finance,both
+893,Brandon,Male,60263,2.709,False,Sales,Brandon,Male,60263,2.709,False,Sales,both
+894,Frank,Male,91406,5.681,True,Business Development,Frank,Male,91406,5.681,True,Business Development,both
+895,Betty,Female,37005,7.645,True,Marketing,Betty,Female,37005,7.645,True,Marketing,both
+896,Janice,,139791,16.968,False,Business Development,Janice,,139791,16.968,False,Business Development,both
+897,Victor,Male,45267,3.942,True,Sales,Victor,Male,45267,3.942,True,Sales,both
+898,Kenneth,,95296,10.146,False,Finance,Kenneth,,95296,10.146,False,Finance,both
+899,Jane,Female,59680,15.211,True,Business Development,Jane,Female,59680,15.211,True,Business Development,both
+900,Walter,Male,144701,16.323,True,Marketing,Walter,Male,144701,16.323,True,Marketing,both
+901,Christina,Female,35477,18.178,False,Human Resources,Christina,Female,35477,18.178,False,Human Resources,both
+902,Patricia,Female,119266,6.911,False,Distribution,Patricia,Female,119266,6.911,False,Distribution,both
+903,,Male,103877,6.322,,Distribution,,Male,103877,6.322,,Distribution,both
+904,Heather,Female,47605,14.955,True,Human Resources,Heather,Female,47605,14.955,True,Human Resources,both
+905,Stephanie,Female,136604,6.16,True,Human Resources,Stephanie,Female,136604,6.16,True,Human Resources,both
+906,Alice,Female,121250,4.363,True,Finance,Alice,Female,121250,4.363,True,Finance,both
+907,Frances,Female,35884,17.667,False,Sales,Frances,Female,35884,17.667,False,Sales,both
+908,Elizabeth,Female,137144,10.081,False,Finance,Elizabeth,Female,137144,10.081,False,Finance,both
+909,Janice,Female,102697,3.283,False,Engineering,Janice,Female,102697,3.283,False,Engineering,both
+910,Donald,Male,61999,6.466,False,Product,Donald,Male,61999,6.466,False,Product,both
+911,Melissa,Female,45223,8.879,True,Legal,Melissa,Female,45223,8.879,True,Legal,both
+912,Carl,Male,54033,15.528,True,Business Development,Carl,Male,54033,15.528,True,Business Development,both
+913,Joe,Male,126120,1.02,False,,Joe,Male,126120,1.02,False,,both
+914,Lois,Female,99747,6.168,False,Marketing,Lois,Female,99747,6.168,False,Marketing,both
+915,Ann,Female,71958,5.272,True,Distribution,Ann,Female,71958,5.272,True,Distribution,both
+916,Todd,Male,115566,6.716,True,Client Services,Todd,Male,115566,6.716,True,Client Services,both
+917,Marilyn,Female,118369,7.696,True,Business Development,Marilyn,Female,118369,7.696,True,Business Development,both
+918,Shawn,Male,51667,6.339,False,Product,Shawn,Male,51667,6.339,False,Product,both
+919,Ryan,Male,85858,19.475,False,Client Services,Ryan,Male,85858,19.475,False,Client Services,both
+920,Sean,Male,131423,8.957,False,Distribution,Sean,Male,131423,8.957,False,Distribution,both
+921,Rose,Female,49538,9.828,False,Client Services,Rose,Female,49538,9.828,False,Client Services,both
+922,George,Male,50369,18.9,True,Sales,George,Male,50369,18.9,True,Sales,both
+923,Arthur,Male,86615,3.412,True,Business Development,Arthur,Male,86615,3.412,True,Business Development,both
+924,Irene,,135369,4.38,False,Business Development,Irene,,135369,4.38,False,Business Development,both
+925,Deborah,Female,60003,9.624,False,Client Services,Deborah,Female,60003,9.624,False,Client Services,both
+926,,Female,95866,19.388,,Sales,,Female,95866,19.388,,Sales,both
+927,Judith,Female,109324,19.488,False,Distribution,Judith,Female,109324,19.488,False,Distribution,both
+928,Philip,Male,103557,16.014,True,Business Development,Philip,Male,103557,16.014,True,Business Development,both
+929,Jeffrey,Male,111376,2.673,True,Business Development,Jeffrey,Male,111376,2.673,True,Business Development,both
+930,Theresa,Female,75661,1.079,True,Legal,Theresa,Female,75661,1.079,True,Legal,both
+931,Nancy,Female,85213,2.386,True,Marketing,Nancy,Female,85213,2.386,True,Marketing,both
+932,Harold,Male,140444,3.771,False,Distribution,Harold,Male,140444,3.771,False,Distribution,both
+933,Bonnie,Female,90427,2.01,True,Client Services,Bonnie,Female,90427,2.01,True,Client Services,both
+934,Doris,Female,141439,3.799,False,Business Development,Doris,Female,141439,3.799,False,Business Development,both
+935,Samuel,Male,43694,3.787,True,Engineering,Samuel,Male,43694,3.787,True,Engineering,both
+936,Alice,Female,131952,12.09,False,Engineering,Alice,Female,131952,12.09,False,Engineering,both
+937,Maria,Female,96250,10.056,False,Business Development,Maria,Female,96250,10.056,False,Business Development,both
+938,Aaron,,63126,18.424,False,Client Services,Aaron,,63126,18.424,False,Client Services,both
+939,Mark,,44836,2.657,False,Client Services,Mark,,44836,2.657,False,Client Services,both
+940,Ralph,,70635,2.147,False,Client Services,Ralph,,70635,2.147,False,Client Services,both
+941,Andrew,Male,137386,8.611,True,Distribution,Andrew,Male,137386,8.611,True,Distribution,both
+942,William,Male,104840,15.653,True,Engineering,William,Male,104840,15.653,True,Engineering,both
+943,Lori,Female,75498,6.537,True,Marketing,Lori,Female,75498,6.537,True,Marketing,both
+944,Wayne,Male,67471,2.728,False,Engineering,Wayne,Male,67471,2.728,False,Engineering,both
+945,Kenneth,Male,101914,1.905,True,Distribution,Kenneth,Male,101914,1.905,True,Distribution,both
+946,Gerald,,93712,17.426,True,Distribution,Gerald,,93712,17.426,True,Distribution,both
+947,,Female,133472,16.941,,Distribution,,Female,133472,16.941,,Distribution,both
+948,,Male,107351,5.329,,Marketing,,Male,107351,5.329,,Marketing,both
+949,Ashley,Female,142410,11.048,True,Engineering,Ashley,Female,142410,11.048,True,Engineering,both
+950,Scott,Male,37385,8.226,True,Business Development,Scott,Male,37385,8.226,True,Business Development,both
+951,Paula,Female,58423,10.833,False,Business Development,Paula,Female,58423,10.833,False,Business Development,both
+952,,Female,143638,9.662,,,,Female,143638,9.662,,,both
+953,Teresa,Female,113425,11.907,True,Human Resources,Teresa,Female,113425,11.907,True,Human Resources,both
+954,Randy,Male,57266,14.077,False,Product,Randy,Male,57266,14.077,False,Product,both
+955,Joe,Male,119667,1.148,True,Finance,Joe,Male,119667,1.148,True,Finance,both
+956,Sarah,Female,127118,11.176,False,Legal,Sarah,Female,127118,11.176,False,Legal,both
+957,Beverly,Female,80838,8.115,False,Engineering,Beverly,Female,80838,8.115,False,Engineering,both
+958,Jeffrey,Male,70990,15.901,True,Sales,Jeffrey,Male,70990,15.901,True,Sales,both
+959,Gloria,Female,39833,9.631,False,Engineering,Gloria,Female,39833,9.631,False,Engineering,both
+960,Albert,Male,45094,5.85,True,Business Development,Albert,Male,45094,5.85,True,Business Development,both
+961,Stephen,Male,93997,18.093,True,Business Development,Stephen,Male,93997,18.093,True,Business Development,both
+962,Antonio,,103050,3.05,False,Legal,Antonio,,103050,3.05,False,Legal,both
+963,Jonathan,Male,121797,16.923,False,Product,Jonathan,Male,121797,16.923,False,Product,both
+964,Ann,Female,89443,17.94,True,Sales,Ann,Female,89443,17.94,True,Sales,both
+965,Bruce,Male,35802,12.391,True,Sales,Bruce,Male,35802,12.391,True,Sales,both
+966,Catherine,Female,68164,18.393,False,Client Services,Catherine,Female,68164,18.393,False,Client Services,both
+967,Louis,Male,93022,9.146,True,Human Resources,Louis,Male,93022,9.146,True,Human Resources,both
+968,Thomas,Male,105681,19.572,False,Engineering,Thomas,Male,105681,19.572,False,Engineering,both
+969,Louise,Female,43050,11.671,False,Distribution,Louise,Female,43050,11.671,False,Distribution,both
+970,Linda,Female,44486,17.308,True,Engineering,Linda,Female,44486,17.308,True,Engineering,both
+971,Alice,Female,63571,15.397,True,Product,Alice,Female,63571,15.397,True,Product,both
+972,Patrick,Male,75423,5.368,True,Business Development,Patrick,Male,75423,5.368,True,Business Development,both
+973,Victor,,76381,11.159,True,Sales,Victor,,76381,11.159,True,Sales,both
+974,Russell,Male,137359,11.105,False,Business Development,Russell,Male,137359,11.105,False,Business Development,both
+975,Harry,Male,67656,16.455,True,Client Services,Harry,Male,67656,16.455,True,Client Services,both
+976,Susan,Female,92436,12.467,False,Sales,Susan,Female,92436,12.467,False,Sales,both
+977,Denise,Female,137954,4.195,True,Legal,Denise,Female,137954,4.195,True,Legal,both
+978,Sarah,Female,124566,5.949,False,Product,Sarah,Female,124566,5.949,False,Product,both
+979,Sean,Male,66146,11.178,False,Human Resources,Sean,Male,66146,11.178,False,Human Resources,both
+980,Ernest,Male,142935,13.198,True,Product,Ernest,Male,142935,13.198,True,Product,both
+981,Kimberly,Female,46233,8.862,True,Engineering,Kimberly,Female,46233,8.862,True,Engineering,both
+982,James,Male,148985,19.28,False,Legal,James,Male,148985,19.28,False,Legal,both
+983,Rose,Female,91411,8.639,True,Human Resources,Rose,Female,91411,8.639,True,Human Resources,both
+984,John,Male,146907,11.738,False,Engineering,John,Male,146907,11.738,False,Engineering,both
+985,Maria,Female,43455,13.04,False,Engineering,Maria,Female,43455,13.04,False,Engineering,both
+986,Stephen,,85668,1.909,False,Legal,Stephen,,85668,1.909,False,Legal,both
+987,Donna,Female,82871,17.999,False,Marketing,Donna,Female,82871,17.999,False,Marketing,both
+988,Gloria,Female,136709,10.331,True,Finance,Gloria,Female,136709,10.331,True,Finance,both
+989,Alice,Female,47638,11.209,False,Human Resources,Alice,Female,47638,11.209,False,Human Resources,both
+990,Justin,,38344,3.794,False,Legal,Justin,,38344,3.794,False,Legal,both
+991,Robin,Female,100765,10.982,True,Client Services,Robin,Female,100765,10.982,True,Client Services,both
+992,Rose,Female,134505,11.051,True,Marketing,Rose,Female,134505,11.051,True,Marketing,both
+993,Anthony,Male,112769,11.625,True,Finance,Anthony,Male,112769,11.625,True,Finance,both
+994,Tina,Female,56450,19.04,True,Engineering,Tina,Female,56450,19.04,True,Engineering,both
+995,George,Male,98874,4.479,True,Marketing,George,Male,98874,4.479,True,Marketing,both
+996,Henry,,132483,16.655,False,Distribution,Henry,,132483,16.655,False,Distribution,both
+997,Phillip,Male,42392,19.675,False,Finance,Phillip,Male,42392,19.675,False,Finance,both
+998,Russell,Male,96914,1.421,False,Product,Russell,Male,96914,1.421,False,Product,both
+999,Larry,Male,60500,11.985,False,Business Development,Larry,Male,60500,11.985,False,Business Development,both
+1000,Albert,Male,129949,10.169,True,Sales,Albert,Male,129949,10.169,True,Sales,both
