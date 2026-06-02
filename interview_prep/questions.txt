@@ -1,0 +1,8 @@
+1 - How would you compare two dataframes from different databases?
+ → read_sql + merge + mismatch filter
+2-How do you handle type mismatches between SQL Server and Snowflake?
+ → normalize dtypes with a type map before comparing
+3-Write a function to find rows in source but not in target" → 
+merge with indicator=True, then filter on left_only
+4-How do you report validation results?" →
+build a summary DataFrame, write to Excel with df.to_excel()

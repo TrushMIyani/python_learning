@@ -1,4 +1,8 @@
 Id,First_Name,Gender,Salary,Bonus_Percent,Senior_Management,Team
+1005,Douglasx,Female,97308,6.945,TRUE,Marketing
+2,Thomasx,Female,61933,4.17,TRUE,
+3,Mariax,Male,130590,11.858,FALSE,Finance
+4,Jerry,Female,138705,9.34,TRUE,Finance
 1,Douglas,Male,97308,6.945,TRUE,Marketing
 1007,Thomas,Male,61933,4.17,TRUE,
 3,Maria,Female,130590,11.858,FALSE,Finance

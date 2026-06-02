@@ -1,0 +1,18 @@
+validation:
+    null_check: True
+
+tables:
+    -  AIRBNB.RAW.RAW_LISTINGS
+    - AIRBNB.RAW.RAW_HOSTS
+
+reladiff:
+    account: AUIJDDK-LS81830
+    database: SNOWFLAKE_PUBLIC_DATA_FREE
+    schema: PUBLIC_DATA_FREE
+    warehouse: COMPUTE_WH
+    role: ACCOUNTADMIN
+    key: ID
+    stats_only: false
+    json: false
+    sample_limit: 10
+    sample_exclusive_rows: true
